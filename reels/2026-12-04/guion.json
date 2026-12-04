@@ -1,0 +1,22 @@
+{
+ "slug": "2026-12-04_jurados",
+ "theme": "light",
+ "filename": "Reel_OLEGISAR_2026-12-04_Juicio_por_jurados",
+ "hook": {"text": "La Constitución pide jurados desde 1853, y la justicia federal nunca los tuvo.", "hl": [3,4,5,10,11,12], "size": 100},
+ "facts": [
+  {"tag": "CONSTITUCIÓN NACIONAL", "num": "3",
+   "label": "artículos de la Constitución mandan el juicio por jurados, que son el 24, el 75 inciso 12 y el 118.",
+   "details": ["El mandato ya estaba en el texto de 1853 y la reforma de 1994 lo dejó intacto."],
+   "source": "Fuente: Constitución Nacional, arts. 24, 75 inc. 12 y 118"},
+  {"tag": "JUSTICIA FEDERAL", "num": "173 años",
+   "label": "pasaron desde 1853 sin que el Congreso dicte la ley de jurados para los tribunales federales.",
+   "details": ["En 2024 un proyecto obtuvo dictamen de comisión en Diputados, y aun así la ley sigue sin sancionarse."],
+   "source": "Fuentes: Diario Judicial, 23/10/2024; justicia.ar, consultado en diciembre de 2026"},
+  {"tag": "LAS PROVINCIAS", "num": "11",
+   "label": "provincias y la Ciudad de Buenos Aires ya juzgan algunos delitos con jurados populares.",
+   "details": ["Córdoba empezó en 2005, y la Ciudad sancionó su ley, la 6.451, en 2021."],
+   "source": "Fuente: justicia.ar, «Juicio por jurados» (diciembre de 2026)"}
+ ],
+ "statement": {"a": "Las provincias ya confían en sus vecinos para juzgar.", "b": "¿Por qué la justicia federal todavía no?"},
+ "cta": {"l1": "Leemos las leyes para contarte qué manda la Constitución y qué se cumple.", "l2": "Mandáselo a quien cree que los jurados son cosa de películas."}
+}
