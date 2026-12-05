@@ -62,13 +62,28 @@ class Fact(E.Fact):
 
 
 class Hook(A.Statement):
-    """Gancho con el texto completo desde el primer fotograma, para que la vista previa
-    y la portada de Instagram ya muestren las letras. Solo se mueve el fondo."""
+    """Portada: la frase del gancho grande y centrada, completa desde el primer fotograma,
+    para que la vista previa y la portada de Instagram ya muestren las letras."""
+    def __init__(self, *a, **k):
+        super().__init__(*a, **k)
+        lines, cur, cw = [], [], 0
+        for im, sp in self.w:
+            if cur and cw + im.width > 920:
+                lines.append((cur, cw - cur[-1][1])); cur, cw = [], 0
+            cur.append((im, sp)); cw += im.width + sp
+        if cur: lines.append((cur, cw - cur[-1][1]))
+        self.lines = lines
+        self.y0 = int(H / 2 - len(lines) * self.lh / 2 - 40)
     def frame(self, t):
         fr = A.net_base(t); fo = A.fo_of(t, self.dur)
-        put(fr, R.GLOW, X + 300 - R.GLOW.width / 2, self.y + 120 - R.GLOW.height / 2, 0.4 * fo)
-        put(fr, header(), X, 250, 1.0)
-        A.words_reveal(fr, self.w, X, self.y, 900, -10, t, self.lh, fo=fo)
+        put(fr, R.GLOW_C, W / 2 - R.GLOW_C.width / 2, H / 2 - R.GLOW_C.height / 2, 0.45 * fo)
+        put(fr, header(), W / 2 - header().width / 2, 250, 1.0)
+        y = self.y0
+        for words, lw in self.lines:
+            x = W / 2 - lw / 2
+            for im, sp in words:
+                put(fr, im, x, y, fo); x += im.width + sp
+            y += self.lh
         return fr
 
 
