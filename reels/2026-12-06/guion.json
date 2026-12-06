@@ -1,0 +1,51 @@
+{
+ "slug": "2026-12-06_promulgacion_parcial",
+ "theme": "light",
+ "filename": "Reel_OLEGISAR_2026-12-06_Promulgacion_parcial",
+ "hook": {
+  "text": "Tras un veto parcial, el resto del proyecto solo se promulga si conserva autonomía normativa.",
+  "hl": [
+   2,
+   3,
+   13,
+   14
+  ],
+  "size": 90
+ },
+ "facts": [
+  {
+   "tag": "CONSTITUCIÓN NACIONAL, ART. 80",
+   "headline": "«Las partes no observadas solamente podrán ser promulgadas si tienen autonomía normativa»",
+   "details": [
+    "Además, su aprobación parcial no puede alterar el espíritu ni la unidad del proyecto, y rige el trámite de los DNU."
+   ],
+   "source": "Fuente: Constitución Nacional, art. 80 (texto de 1994)"
+  },
+  {
+   "tag": "CSJN, «COLELLA» (1967)",
+   "num": "4 de 62",
+   "label": "artículos del proyecto promulgó el Poder Ejecutivo, y la Corte declaró inválida esa promulgación parcial.",
+   "details": [
+    "La Corte entendió que el proyecto era «un todo inescindible», de modo que lo promulgado no constituía una ley válida y obligatoria."
+   ],
+   "source": "Fuentes: CSJN, «Colella», Fallos: 268:352 (1967); Secretaría de Jurisprudencia CSJN (2023)"
+  },
+  {
+   "tag": "LEY 26.122, ARTS. 14 Y 19",
+   "num": "10 días",
+   "label": "hábiles tiene la Comisión Bicameral Permanente para dictaminar sobre el decreto de promulgación parcial.",
+   "details": [
+    "El dictamen debe pronunciarse sobre la autonomía normativa de lo promulgado y sobre la unidad del proyecto sancionado."
+   ],
+   "source": "Fuente: Ley 26.122, arts. 14, 16 y 19 (B.O. 28/07/2006)"
+  }
+ ],
+ "statement": {
+  "a": "Tras el veto parcial, la cuestión es si el texto sancionado es escindible.",
+  "b": "La Ley 26.122 ordena el control político y la Corte fijó el criterio de la unidad."
+ },
+ "cta": {
+  "l1": "Análisis normativo y jurisprudencial del Observatorio Legislativo Argentino",
+  "l2": ""
+ }
+}
