@@ -1,0 +1,61 @@
+{
+ "slug": "2026-12-07_1900_delegacion_legislativa",
+ "theme": "light",
+ "filename": "Reel_OLEGISAR_2026-12-07_1900_Delegacion_legislativa",
+ "hook": {
+  "text": "El artículo 76 prohíbe la delegación legislativa y solo la admite con materia, plazo y bases.",
+  "hl": [
+   5,
+   6,
+   12,
+   13,
+   15
+  ],
+  "size": 90
+ },
+ "facts": [
+  {
+   "tag": "CONSTITUCIÓN NACIONAL, ART. 76",
+   "num": "3",
+   "label": "condiciones habilitan la delegación excepcional, que son materia determinada, plazo fijado y bases.",
+   "details": [
+    "Solo en materias de administración o de emergencia pública. La caducidad por el transcurso del plazo no importa revisión de las relaciones jurídicas nacidas al amparo de las normas delegadas."
+   ],
+   "source": "Fuente: Constitución Nacional, art. 76 (texto de 1994)"
+  },
+  {
+   "tag": "DISPOSICIÓN TRANSITORIA OCTAVA",
+   "num": "5 años",
+   "label": "fijó como plazo de caducidad para la legislación delegada preexistente sin plazo, salvo ratificación expresa por ley.",
+   "details": [
+    "La Ley 26.519 ratificó esa delegación por un año desde el 24/08/2009 y creó una comisión bicameral especial para revisarla."
+   ],
+   "source": "Fuentes: CN, disp. trans. octava; Ley 26.519, arts. 1 a 3 (B.O. 24/08/2009)"
+  },
+  {
+   "tag": "CSJN, «COLEGIO PÚBLICO DE ABOGADOS» (2008)",
+   "headline": "«La delegación sin bases está prohibida»",
+   "details": [
+    "Ante bases genéricas, quien invoca el decreto delegado debe demostrar que es una concreción de la política legislativa fijada por el Congreso."
+   ],
+   "source": "Fuente: CSJN, Fallos: 331:2406 (04/11/2008)"
+  },
+  {
+   "tag": "LEY 26.122, ARTS. 12 Y 13",
+   "num": "10 días",
+   "label": "tiene el Poder Ejecutivo para someter el decreto delegado a la Comisión Bicameral Permanente.",
+   "details": [
+    "La Comisión dictamina sobre la procedencia formal y la adecuación del decreto a la materia, a las bases y al plazo de la delegación."
+   ],
+   "source": "Fuente: Ley 26.122, arts. 12 y 13 (B.O. 28/07/2006)"
+  }
+ ],
+ "statement": {
+  "a": "La delegación legislativa es una excepción de alcance estricto.",
+  "b": "El Congreso fija las bases y la Corte precisó su estándar."
+ },
+ "cta": {
+  "l1": "Análisis normativo y jurisprudencial del Observatorio Legislativo Argentino",
+  "l2": ""
+ }
+}
