@@ -1,0 +1,62 @@
+{
+ "slug": "rigi_ypf_lng",
+ "theme": "dark",
+ "filename": "Reel_OLEGISAR_RIGI_YPF_LNG",
+ "hook": {
+  "text": "El mayor proyecto de YPF ya tiene 30 años de estabilidad normativa garantizada por ley.",
+  "hl": [
+   4,
+   7,
+   8,
+   9,
+   10
+  ],
+  "size": 88
+ },
+ "facts": [
+  {
+   "tag": "COMITÉ EVALUADOR DEL RIGI (NOV. 2026)",
+   "num": "USD 50.750",
+   "label": "millones de inversión aprobó el Comité Evaluador para el proyecto de GNL de YPF, Eni y XRG.",
+   "details": [
+    "Prevé dos unidades flotantes de licuefacción en la costa de Río Negro, con una capacidad conjunta de 12 millones de toneladas anuales."
+   ],
+   "source": "Fuentes: Ministerio de Economía (20/11/2026); La Nación y EconoJournal (20/11/2026)"
+  },
+  {
+   "tag": "LEY 27.742, TÍTULO VII (RIGI)",
+   "num": "30 años",
+   "label": "de estabilidad normativa para los incentivos fiscales, aduaneros y cambiarios, contados desde la adhesión.",
+   "details": [
+    "La alícuota del impuesto a las ganancias del vehículo de proyecto queda fijada en el 25%."
+   ],
+   "source": "Fuentes: Ley 27.742, Título VII; Ministerio de Economía, «¿Qué es el RIGI?»"
+  },
+  {
+   "tag": "EXPORTACIÓN ESTRATÉGICA DE LARGO PLAZO",
+   "num": "100%",
+   "label": "de libre disponibilidad de las divisas de exportación desde el tercer año de operación.",
+   "details": [
+    "El esquema es escalonado, con 20% el primer año y 40% el segundo, mientras que en el régimen general el 100% se alcanza recién en el cuarto año."
+   ],
+   "source": "Fuentes: Ley 27.742; Decreto 749/2024; Ministerio de Economía"
+  },
+  {
+   "tag": "DECRETO 105/2026",
+   "num": "1 año",
+   "label": "de prórroga dispuso el decreto, de modo que la adhesión puede solicitarse hasta el 8 de julio de 2027.",
+   "details": [
+    "Fijó además en USD 600 millones la inversión mínima para los desarrollos upstream de petróleo y gas orientados a la exportación."
+   ],
+   "source": "Fuente: Decreto 105/2026 (B.O. 19/02/2026)"
+  }
+ ],
+ "statement": {
+  "a": "En los grandes proyectos energéticos, la estabilidad normativa es la variable jurídica central.",
+  "b": "El RIGI la fija por ley durante 30 años."
+ },
+ "cta": {
+  "l1": "Análisis normativo del Observatorio Legislativo Argentino",
+  "l2": ""
+ }
+}
