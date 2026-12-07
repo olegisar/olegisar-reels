@@ -1,0 +1,54 @@
+{
+ "slug": "amparo_siri_kot",
+ "theme": "dark",
+ "filename": "Reel_OLEGISAR_Amparo_Siri_Kot",
+ "hook": {
+  "text": "El amparo no nació en una ley sino en dos sentencias de la Corte Suprema.",
+  "hl": [1, 9, 10],
+  "size": 92
+ },
+ "facts": [
+  {
+   "tag": "CSJN, «SIRI» (1957)",
+   "headline": "«Las garantías individuales existen y protegen a los individuos por el solo hecho de estar consagradas en la Constitución»",
+   "details": [
+    "Ángel Siri dirigía el diario «Mercedes», clausurado por la policía, y la Corte ordenó levantar la clausura aunque ninguna ley reglamentaba el amparo."
+   ],
+   "source": "Fuente: CSJN, «Siri, Ángel», Fallos: 239:459 (27/12/1957)"
+  },
+  {
+   "tag": "CSJN, «KOT» (1958)",
+   "num": "8 meses",
+   "label": "después de «Siri», la Corte extendió el amparo a los actos de particulares.",
+   "details": [
+    "Frente a la ocupación de una fábrica textil en San Martín, la mayoría sostuvo que no es esencial distinguir si la restricción proviene de la autoridad pública o de particulares."
+   ],
+   "source": "Fuente: CSJN, «Samuel Kot S.R.L.», Fallos: 241:291 (05/09/1958)"
+  },
+  {
+   "tag": "LEY 16.986 (1966), ART. 2",
+   "num": "15 días",
+   "label": "hábiles fijó la ley como plazo para promover el amparo contra actos de autoridad pública.",
+   "details": [
+    "También lo declaró inadmisible cuando exigiera declarar la inconstitucionalidad de leyes, decretos u ordenanzas."
+   ],
+   "source": "Fuente: Ley 16.986, arts. 1 y 2 (18/10/1966)"
+  },
+  {
+   "tag": "CONSTITUCIÓN NACIONAL, ART. 43",
+   "headline": "«El juez podrá declarar la inconstitucionalidad de la norma en que se funde el acto u omisión lesiva»",
+   "details": [
+    "La reforma de 1994 incorporó el amparo contra autoridades públicas o particulares por derechos reconocidos en la Constitución, un tratado o una ley."
+   ],
+   "source": "Fuente: Constitución Nacional, art. 43 (texto de 1994)"
+  }
+ ],
+ "statement": {
+  "a": "La Corte creó el amparo antes que el legislador.",
+  "b": "El artículo 43 consolidó en 1994 la línea que abrieron «Siri» y «Kot»."
+ },
+ "cta": {
+  "l1": "Análisis normativo y jurisprudencial del Observatorio Legislativo Argentino",
+  "l2": ""
+ }
+}
