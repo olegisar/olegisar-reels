@@ -1,0 +1,56 @@
+{
+ "slug": "2026-12-08_1300_control_de_oficio",
+ "theme": "light",
+ "filename": "Reel_OLEGISAR_2026-12-08_1300_Control_de_oficio",
+ "hook": {
+  "text": "De «Ganadera Los Lagos» a «Rodríguez Pereyra», la Corte pasó a admitir la inconstitucionalidad de oficio.",
+  "hl": [
+   13,
+   14,
+   15
+  ],
+  "size": 86
+ },
+ "facts": [
+  {
+   "tag": "CSJN, «GANADERA LOS LAGOS» (1941)",
+   "headline": "La declaración requería petición de parte",
+   "details": [
+    "La Corte sostuvo entonces que los jueces no podían declarar por propia iniciativa la inconstitucionalidad de los actos legislativos."
+   ],
+   "source": "Fuente: CSJN, Fallos: 190:142 (1941)"
+  },
+  {
+   "tag": "CSJN, «MILL DE PEREYRA» Y «BANCO COMERCIAL»",
+   "headline": "De votos separados a un voto de mayoría",
+   "details": [
+    "En «Mill de Pereyra» (27/09/2001) una mayoría de jueces, en votos separados, admitió la declaración de oficio, y en «Banco Comercial de Finanzas» (19/08/2004) el criterio quedó expresado en un voto de mayoría."
+   ],
+   "source": "Fuentes: CSJN, Fallos: 324:3219; causa B. 1160 XXXVI (19/08/2004)"
+  },
+  {
+   "tag": "CSJN, «RODRÍGUEZ PEREYRA» (2012)",
+   "headline": "«Están obligados a ejercer, de oficio, el control de convencionalidad»",
+   "details": [
+    "Declaró inconstitucional en el caso el art. 76, inc. 3, ap. c) de la Ley 19.101 (t.o. Ley 22.511), aunque la parte actora no lo había impugnado."
+   ],
+   "source": "Fuente: CSJN, Fallos: 335:2333 (27/11/2012), cons. 12"
+  },
+  {
+   "tag": "LÍMITES DEL CONTROL DE OFICIO",
+   "headline": "Un remedio de última ratio",
+   "details": [
+    "Se ejerce dentro de las competencias y regulaciones procesales del tribunal, y la Corte señaló que no genera un desequilibrio de poderes a favor del Poder Judicial."
+   ],
+   "source": "Fuente: CSJN, Fallos: 335:2333, cons. 7, 13 y 14"
+  }
+ ],
+ "statement": {
+  "a": "El control difuso ya no depende del planteo de parte.",
+  "b": "Queda sujeto a la competencia, al proceso y a la estricta necesidad."
+ },
+ "cta": {
+  "l1": "Análisis normativo y jurisprudencial del Observatorio Legislativo Argentino",
+  "l2": ""
+ }
+}

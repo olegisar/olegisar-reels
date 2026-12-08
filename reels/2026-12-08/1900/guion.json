@@ -1,0 +1,62 @@
+{
+ "slug": "2026-12-08_1900_reforma_lnpa",
+ "theme": "dark",
+ "filename": "Reel_OLEGISAR_2026-12-08_1900_Reforma_LNPA",
+ "hook": {
+  "text": "La Ley 27.742 llevó a 180 días hábiles judiciales el plazo de la acción de impugnación.",
+  "hl": [
+   5,
+   6,
+   7,
+   8,
+   13,
+   14,
+   15
+  ],
+  "size": 92
+ },
+ "facts": [
+  {
+   "tag": "LEY 19.549, ART. 25",
+   "num": "180 días",
+   "label": "hábiles judiciales es el plazo para la acción de impugnación judicial, que antes era de 90 días.",
+   "details": [
+    "El texto vigente surge de la sustitución dispuesta por la Ley 27.742, publicada en el Boletín Oficial el 8/7/2024."
+   ],
+   "source": "Fuentes: Ley 19.549, art. 25; Ley 27.742 (B.O. 8/7/2024)"
+  },
+  {
+   "tag": "LEY 19.549, ART. 10",
+   "num": "60 días",
+   "label": "es el plazo máximo de pronunciamiento cuando las normas especiales no prevén otro.",
+   "details": [
+    "Vencido el plazo, el silencio ante pretensiones que requieren un pronunciamiento concreto se interpreta como negativa, y solo una disposición expresa puede darle sentido positivo."
+   ],
+   "source": "Fuente: Ley 19.549, art. 10 (sust. por art. 31, Ley 27.742)"
+  },
+  {
+   "tag": "ART. 10, INC. B)",
+   "headline": "Silencio positivo en autorizaciones regladas",
+   "details": [
+    "En principio no rige en salud pública, medio ambiente, servicios públicos ni bienes del dominio público, salvo norma específica. El Decreto 971/2024 aprobó los listados de trámites."
+   ],
+   "source": "Fuentes: Ley 19.549, art. 10, inc. b); Decreto 971/2024 (B.O. 1/11/2024)"
+  },
+  {
+   "tag": "LEY 19.549, ART. 1 BIS",
+   "headline": "Tutela administrativa efectiva",
+   "details": [
+    "Comprende el derecho a ser oído, a ofrecer y producir pruebas, a una decisión fundada y a un plazo razonable."
+   ],
+   "source": "Fuente: Ley 19.549, art. 1 bis, inc. a) (incorp. por Ley 27.742)"
+  }
+ ],
+ "statement": {
+  "a": "La reforma hace de la tutela administrativa efectiva un principio legal expreso.",
+  "b": "Plazos y silencio se leen ahora a la luz de ese principio."
+ },
+ "cta": {
+  "l1": "Análisis normativo y jurisprudencial del Observatorio Legislativo Argentino",
+  "l2": ""
+ }
+}

@@ -1,0 +1,61 @@
+{
+ "slug": "2026-12-08_0830_jerarquia_constitucional_tratados",
+ "theme": "dark",
+ "filename": "Reel_OLEGISAR_2026-12-08_0830_Jerarquia_constitucional_tratados",
+ "hook": {
+  "text": "Después de 1994, el Congreso dio jerarquía constitucional a cuatro convenciones con mayoría agravada.",
+  "hl": [
+   6,
+   7,
+   9,
+   12,
+   13
+  ],
+  "size": 88
+ },
+ "facts": [
+  {
+   "tag": "CN, ART. 75 INC. 22, PÁRR. 3",
+   "num": "2/3",
+   "label": "de la totalidad de los miembros de cada Cámara son necesarios para dar jerarquía constitucional a un tratado de derechos humanos.",
+   "details": [
+    "El voto agravado se computa sobre la composición total y no sobre los presentes, y llega después de la aprobación del tratado por el Congreso."
+   ],
+   "source": "Fuente: Constitución Nacional, art. 75, inc. 22 (reforma de 1994)"
+  },
+  {
+   "tag": "JERARQUÍA DERIVADA",
+   "num": "4",
+   "label": "convenciones la obtuvieron por ley especial, que son las Leyes 24.820, 25.778, 27.044 y 27.700.",
+   "details": [
+    "Desaparición forzada (1997), imprescriptibilidad de los crímenes de lesa humanidad (2003), discapacidad (2014) y personas mayores (2022)."
+   ],
+   "source": "Fuentes: BCN, Dossier 301 (julio de 2024); leyes citadas"
+  },
+  {
+   "tag": "LEYES 27.360 Y 27.700",
+   "num": "2 leyes",
+   "label": "requirió, como en los otros tres casos, la Convención sobre Personas Mayores, una aprobatoria y otra de jerarquía.",
+   "details": [
+    "La Ley 27.700 se sancionó el 9/11/2022 y se publicó en el Boletín Oficial el 30/11/2022."
+   ],
+   "source": "Fuentes: Ley 27.700, art. 1 (B.O. 30/11/2022); Ley 27.360"
+  },
+  {
+   "tag": "CN, ART. 75 INC. 22, PÁRR. 2",
+   "headline": "La denuncia también exige mayoría agravada",
+   "details": [
+    "Los instrumentos enumerados en 1994 solo pueden ser denunciados por el Poder Ejecutivo con aprobación previa de dos tercios de la totalidad de los miembros de cada Cámara."
+   ],
+   "source": "Fuente: Constitución Nacional, art. 75, inc. 22"
+  }
+ ],
+ "statement": {
+  "a": "La jerarquía constitucional derivada exige una doble intervención del Congreso.",
+  "b": "Primero aprueba el tratado y después vota la mayoría agravada."
+ },
+ "cta": {
+  "l1": "Análisis normativo y jurisprudencial del Observatorio Legislativo Argentino",
+  "l2": ""
+ }
+}
