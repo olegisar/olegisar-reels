@@ -1,0 +1,59 @@
+{
+ "slug": "2026-12-09_0830_mayorias_agravadas",
+ "theme": "light",
+ "filename": "Reel_OLEGISAR_2026-12-09_0830_Mayorias_agravadas",
+ "hook": {
+  "text": "La Constitución computa algunas mayorías agravadas sobre los presentes y otras sobre la totalidad.",
+  "hl": [
+   4,
+   5,
+   8,
+   13
+  ],
+  "size": 88
+ },
+ "facts": [
+  {
+   "tag": "CN, ARTS. 53, 59 Y 99 INC. 4",
+   "num": "2/3",
+   "label": "de los miembros presentes exigen la acusación en juicio político, la condena en el Senado y el acuerdo para jueces de la Corte Suprema.",
+   "details": [
+    "La base de cómputo depende de la asistencia, siempre que la Cámara sesione con el quórum del art. 64, que es la mayoría absoluta de sus miembros."
+   ],
+   "source": "Fuente: Constitución Nacional, arts. 53, 59, 64 y 99 inc. 4"
+  },
+  {
+   "tag": "CN, ARTS. 39, 99 INC. 3 Y 114",
+   "num": "129 y 37",
+   "label": "votos afirmativos, en Diputados y en el Senado, son la mayoría absoluta de la totalidad que exigen esas leyes especiales.",
+   "details": [
+    "Las leyes reglamentarias de la iniciativa popular, del trámite de los DNU y del Consejo de la Magistratura se computan sobre 257 y 72 bancas, con independencia de la asistencia."
+   ],
+   "source": "Fuente: Constitución Nacional, arts. 39, 99 inc. 3 y 114"
+  },
+  {
+   "tag": "CN, ARTS. 77 Y 79",
+   "headline": "Régimen electoral y delegación en comisiones",
+   "details": [
+    "Los proyectos que modifiquen el régimen electoral y de partidos políticos requieren mayoría absoluta del total de los miembros, y la misma mayoría habilita delegar en comisión la aprobación en particular."
+   ],
+   "source": "Fuente: Constitución Nacional, art. 77, párr. 2, y art. 79"
+  },
+  {
+   "tag": "CN, ART. 75 INC. 24",
+   "headline": "Dos bases de cómputo en una misma cláusula",
+   "details": [
+    "Un tratado de integración con Estados ajenos a Latinoamérica exige primero que la mayoría absoluta de los presentes declare su conveniencia y, transcurridos 120 días, la mayoría absoluta de la totalidad."
+   ],
+   "source": "Fuente: Constitución Nacional, art. 75 inc. 24 (reforma de 1994)"
+  }
+ ],
+ "statement": {
+  "a": "La base de cómputo integra la mayoría exigida por la Constitución.",
+  "b": "La mayoría absoluta de los presentes y la de la totalidad son exigencias distintas."
+ },
+ "cta": {
+  "l1": "Análisis normativo y jurisprudencial del Observatorio Legislativo Argentino",
+  "l2": ""
+ }
+}

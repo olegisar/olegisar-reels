@@ -1,0 +1,60 @@
+{
+ "slug": "2026-12-09_1300_emergencia_ercolano_avico",
+ "theme": "dark",
+ "filename": "Reel_OLEGISAR_2026-12-09_1300_Emergencia_Ercolano_Avico",
+ "hook": {
+  "text": "La doctrina de la emergencia económica tomó forma en la Corte con Ercolano y Avico.",
+  "hl": [
+   1,
+   4,
+   5,
+   12,
+   14
+  ],
+  "size": 88
+ },
+ "facts": [
+  {
+   "tag": "CSJN, FALLOS 136:161 (28/4/1922)",
+   "num": "2 años",
+   "label": "prohibió la Ley 11.157 cobrar por la locación un precio mayor al que se pagaba al 1 de enero de 1920.",
+   "details": [
+    "En «Ercolano», la Corte reconoció un poder de policía amplio, que alcanza la regulación transitoria de derechos patrimoniales ante una crisis habitacional."
+   ],
+   "source": "Fuentes: CSJN, Fallos 136:161; J. S. Ylarri, FORUM n.º 9, UCA (2020)"
+  },
+  {
+   "tag": "LEY 11.741 (B.O. 19/10/1933)",
+   "num": "3 años",
+   "label": "de moratoria para el capital de los créditos hipotecarios y una tasa de interés máxima del 6% fijó la ley de orden público.",
+   "details": [
+    "Se dictó como legislación de emergencia frente a la crisis económica de comienzos de la década de 1930."
+   ],
+   "source": "Fuentes: Ley 11.741; Cianciardo y Sacristán, La Ley, 28/4/2014"
+  },
+  {
+   "tag": "CSJN, FALLOS 172:21 (7/12/1934)",
+   "headline": "Avico c/ de la Pesa convalidó la moratoria",
+   "details": [
+    "Para la moratoria, la Corte se apoyó en lo principal en Home Building & Loan Assn. v. Blaisdell (290 U.S. 398, 1934) y, para el tope de intereses, entre otros argumentos, en Nebbia v. New York."
+   ],
+   "source": "Fuentes: CSJN, Fallos 172:21; Cianciardo y Sacristán, La Ley, 28/4/2014"
+  },
+  {
+   "tag": "PAUTAS DE AVICO",
+   "headline": "Emergencia, interés general, proporcionalidad y transitoriedad",
+   "details": [
+    "La validez exige una emergencia real, una finalidad que proteja intereses generales y no los de un grupo, un remedio proporcionado y una vigencia limitada a la crisis que lo motivó."
+   ],
+   "source": "Fuentes: CSJN, Fallos 172:21; J. S. Ylarri, FORUM n.º 9, UCA (2020)"
+  }
+ ],
+ "statement": {
+  "a": "La emergencia no crea poderes, pero da razón y ocasión para ejercerlos.",
+  "b": "Su límite es la razonabilidad y la transitoriedad."
+ },
+ "cta": {
+  "l1": "Análisis normativo y jurisprudencial del Observatorio Legislativo Argentino",
+  "l2": ""
+ }
+}

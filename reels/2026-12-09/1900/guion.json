@@ -1,0 +1,58 @@
+{
+ "slug": "2026-12-09_1900_responsabilidad_del_estado",
+ "theme": "light",
+ "filename": "Reel_OLEGISAR_2026-12-09_1900_Responsabilidad_del_Estado",
+ "hook": {
+  "text": "La Ley 26.944 desplaza al Código Civil y fija reglas propias para la responsabilidad del Estado.",
+  "hl": [
+   1,
+   2,
+   13,
+   15
+  ],
+  "size": 88
+ },
+ "facts": [
+  {
+   "tag": "LEY 26.944, ART. 1; CCYC, ARTS. 1764 Y 1765",
+   "headline": "Responsabilidad objetiva y directa, regida por el derecho administrativo",
+   "details": [
+    "Las normas del Código Civil no se aplican de manera directa ni subsidiaria, y el Código Civil y Comercial remite la materia al derecho administrativo nacional o local."
+   ],
+   "source": "Fuentes: Ley 26.944, art. 1 (B.O. 8/8/2014); CCyC, arts. 1764 y 1765"
+  },
+  {
+   "tag": "LEY 26.944, ART. 3",
+   "headline": "Actividad ilegítima y falta de servicio",
+   "details": [
+    "Exige daño cierto, imputabilidad material, causalidad adecuada y falta de servicio, y la omisión solo genera responsabilidad si se incumple un deber normativo de actuación expreso y determinado."
+   ],
+   "source": "Fuente: Ley 26.944, art. 3"
+  },
+  {
+   "tag": "LEY 26.944, ARTS. 4 Y 5",
+   "headline": "Actividad legítima y sacrificio especial",
+   "details": [
+    "Requiere causalidad directa, inmediata y exclusiva, ausencia de deber jurídico de soportar el daño y sacrificio especial, tiene carácter excepcional y en ningún caso repara el lucro cesante."
+   ],
+   "source": "Fuente: Ley 26.944, arts. 4 y 5"
+  },
+  {
+   "tag": "LEY 26.944, ARTS. 7, 9 Y 11",
+   "num": "3 años",
+   "label": "es el plazo para demandar al Estado por responsabilidad extracontractual y a sus funcionarios y agentes.",
+   "details": [
+    "La ley invita a las provincias y a la Ciudad Autónoma de Buenos Aires a adherir, de modo que el régimen local depende de cada legislatura."
+   ],
+   "source": "Fuente: Ley 26.944, arts. 7, 9 y 11"
+  }
+ ],
+ "statement": {
+  "a": "La Ley 26.944 ubicó la responsabilidad estatal en el derecho público.",
+  "b": "Cada provincia define su propio régimen."
+ },
+ "cta": {
+  "l1": "Análisis normativo y jurisprudencial del Observatorio Legislativo Argentino",
+  "l2": ""
+ }
+}
