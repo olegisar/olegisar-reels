@@ -1,0 +1,65 @@
+{
+ "slug": "2026-12-10_1300_habitacion_conviviente",
+ "theme": "dark",
+ "filename": "Reel_OLEGISAR_2026-12-10_1300_Habitacion_conviviente",
+ "articulo": {
+  "url": "https://olegisar.org/el-derecho-real-de-habitacion-paralelismo-entre-el-conyuge-superstite-y-el-conviviente-superstite-distincion-o-discriminacion/",
+  "titulo": "El derecho real de habitación: paralelismo entre el cónyuge supérstite y el conviviente supérstite. ¿Distinción o discriminación?",
+  "autor": "Andrea Quintana"
+ },
+ "hook": {
+  "text": "El cónyuge supérstite tiene derecho real de habitación vitalicio, y el conviviente, dos años como máximo.",
+  "hl": [
+   1,
+   2,
+   8,
+   11,
+   12,
+   13
+  ],
+  "size": 88
+ },
+ "facts": [
+  {
+   "tag": "CCYC, ART. 2383",
+   "headline": "Cónyuge supérstite, de pleno derecho y vitalicio",
+   "details": [
+    "El derecho es vitalicio y gratuito y nace de pleno derecho sobre el inmueble del causante que fue el último hogar conyugal, siempre que a la apertura de la sucesión no estuviera en condominio con otras personas. Es inoponible a los acreedores del causante."
+   ],
+   "source": "Fuente: Código Civil y Comercial de la Nación, art. 2383"
+  },
+  {
+   "tag": "CCYC, ART. 527",
+   "num": "2 años",
+   "label": "es el plazo máximo del derecho real de habitación gratuito que puede invocar el conviviente supérstite.",
+   "details": [
+    "Procede solo si carece de vivienda propia habitable o de bienes suficientes para acceder a ella, sobre el inmueble del causante que fue el último hogar familiar y que a la apertura de la sucesión no estaba en condominio."
+   ],
+   "source": "Fuente: Código Civil y Comercial de la Nación, art. 527"
+  },
+  {
+   "tag": "CCYC, ARTS. 510 Y 527",
+   "headline": "Requisitos y causales de extinción propias",
+   "details": [
+    "La protección alcanza a la unión convivencial que cumple el art. 510, que exige, entre otros recaudos, dos años de convivencia. El derecho se extingue si el conviviente constituye una nueva unión convivencial, contrae matrimonio o adquiere vivienda propia habitable o bienes suficientes para acceder a ella."
+   ],
+   "source": "Fuente: Código Civil y Comercial de la Nación, arts. 509, 510 y 527"
+  },
+  {
+   "tag": "PLENO DERECHO E INVOCACIÓN",
+   "headline": "Dos formas de adquisición",
+   "details": [
+    "El art. 2383 atribuye el derecho al cónyuge de pleno derecho, mientras que el art. 527 dispone que el conviviente puede invocarlo, y en la doctrina toma más fuerza la postura que exige pedirlo ante el juez del sucesorio antes de la partición."
+   ],
+   "source": "Fuente: CCyC, arts. 527 y 2383; A. Quintana, OLEGISAR (2021)"
+  }
+ ],
+ "statement": {
+  "a": "La vivienda familiar recibe una protección distinta según el vínculo.",
+  "b": "Quintana sostiene que la diferencia de plazo carece de fundamento suficiente."
+ },
+ "cta": {
+  "l1": "Análisis normativo y doctrinario del Observatorio Legislativo Argentino",
+  "l2": "Basado en «El derecho real de habitación», de Andrea Quintana"
+ }
+}

@@ -1,0 +1,66 @@
+{
+ "slug": "2026-12-10_1900_opa_deber_de_pasividad",
+ "theme": "light",
+ "filename": "Reel_OLEGISAR_2026-12-10_1900_OPA_deber_de_pasividad",
+ "articulo": {
+  "url": "https://olegisar.org/la-toma-de-control-hostil-a-traves-de-la-oferta-publica-de-adquisicion-opa/",
+  "titulo": "La toma de control hostil a través de la oferta pública de adquisición (OPA)",
+  "autor": "Hernán Mercurio"
+ },
+ "hook": {
+  "text": "En una OPA, el directorio de la sociedad objetivo no puede obstaculizarla sin autorización asamblearia.",
+  "hl": [
+   2,
+   4,
+   9,
+   10,
+   11,
+   13,
+   14
+  ],
+  "size": 92
+ },
+ "facts": [
+  {
+   "tag": "LEY 26.831, ART. 154",
+   "headline": "El Decreto 677/01 ya no rige",
+   "details": [
+    "OLEGISAR analizó la toma de control hostil con el marco del Decreto 677/01. La Ley 26.831 (B.O. 28/12/2012) derogó ese decreto, y la Ley 27.440 (B.O. 11/5/2018) sustituyó los arts. 86 a 91 del régimen de oferta pública de adquisición."
+   ],
+   "source": "Fuente: Ley 26.831, art. 154; Ley 27.440, arts. 70 a 75"
+  },
+  {
+   "tag": "LEY 26.831, ART. 86 INCS. G Y M",
+   "headline": "Deber de pasividad del directorio",
+   "details": [
+    "El art. 86 inc. m consagra que al órgano de administración le está vedado obstaculizar el normal desarrollo de la oferta, salvo que busque ofertas alternativas o cuente con autorización previa de la asamblea extraordinaria. El inc. g le exige una opinión fundada, con informes de valuación independientes."
+   ],
+   "source": "Fuente: Ley 26.831, art. 86, texto según Ley 27.440"
+  },
+  {
+   "tag": "LEY 26.831, ART. 87",
+   "num": "50 %",
+   "label": "de los derechos de voto es el supuesto principal de participación de control, que obliga a formular una OPA a precio equitativo.",
+   "details": [
+    "La oferta es posterior y se presenta ante la CNV en el plazo máximo de un mes desde el cierre de la participación de control."
+   ],
+   "source": "Fuente: Ley 26.831, art. 87, texto según Ley 27.440"
+  },
+  {
+   "tag": "LEY 26.831, ART. 88",
+   "headline": "Precio equitativo en la toma de control",
+   "details": [
+    "Es el mayor entre el precio más elevado pagado o acordado por el oferente en los doce meses previos y el precio promedio del semestre anterior al anuncio, con la excepción de liquidez que prevé el propio artículo."
+   ],
+   "source": "Fuente: Ley 26.831, art. 88, texto según Ley 27.440"
+  }
+ ],
+ "statement": {
+  "a": "El derecho argentino admite la toma de control a través del mercado.",
+  "b": "La somete a dos reglas, la pasividad del directorio y el precio equitativo."
+ },
+ "cta": {
+  "l1": "Análisis normativo y jurisprudencial del Observatorio Legislativo Argentino",
+  "l2": "Basado en «La toma de control hostil a través de la oferta pública de adquisición (OPA)», de Hernán Mercurio"
+ }
+}

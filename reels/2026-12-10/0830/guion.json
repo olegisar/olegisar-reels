@@ -1,0 +1,64 @@
+{
+ "slug": "2026-12-10_0830_proyectos_de_particulares",
+ "theme": "light",
+ "filename": "Reel_OLEGISAR_2026-12-10_0830_Proyectos_de_particulares",
+ "articulo": {
+  "url": "https://olegisar.org/los-proyectos-de-ley-de-particulares-en-el-congreso-de-la-nacion-analisis-juridico-politico/",
+  "titulo": "Los proyectos de ley de particulares en el Congreso de la Nación",
+  "autor": "Tomás Brusco"
+ },
+ "hook": {
+  "text": "Cualquier particular puede remitir un proyecto de ley, pero solo la iniciativa popular obliga a tratarlo.",
+  "hl": [
+   1,
+   11,
+   12,
+   13
+  ],
+  "size": 88
+ },
+ "facts": [
+  {
+   "tag": "CN, ARTS. 14 Y 39",
+   "headline": "Petición e iniciativa popular son institutos distintos",
+   "details": [
+    "El art. 14 reconoce a todos los habitantes el derecho de peticionar a las autoridades. El art. 39, incorporado en 1994, da a los ciudadanos la iniciativa de presentar proyectos en la Cámara de Diputados y obliga al Congreso a darles expreso tratamiento dentro de doce meses."
+   ],
+   "source": "Fuente: Constitución Nacional, arts. 14 y 39"
+  },
+  {
+   "tag": "LEY 24.747, ARTS. 3, 4 Y 8",
+   "num": "1,5 %",
+   "label": "del padrón electoral, con al menos seis distritos, exige la ley para la iniciativa popular, aunque la Constitución admite hasta el 3 %.",
+   "details": [
+    "La admisibilidad formal se dictamina en veinte días hábiles, y quedan excluidas las materias que veda el art. 39, tercer párrafo, de la Constitución."
+   ],
+   "source": "Fuente: Ley 24.747 (B.O. 24/12/1996), arts. 3, 4 y 8"
+  },
+  {
+   "tag": "REGLAMENTO HCDN, ARTS. 89, 115 Y 165",
+   "headline": "El proyecto del particular ingresa como asunto particular",
+   "details": [
+    "El art. 115 exige que todo asunto promovido por un diputado se presente en forma de proyecto. Lo que remite un particular se informa en el Boletín de Asuntos Entrados como petición o asunto particular, y solo adquiere estado parlamentario como proyecto si un legislador lo hace suyo."
+   ],
+   "source": "Fuente: Reglamento de la HCDN, arts. 89, 115 y 165; T. Brusco, OLEGISAR (2023)"
+  },
+  {
+   "tag": "BAE DE LA HCDN, 2013 A 2022",
+   "num": "373",
+   "label": "proyectos de ley remitidos por particulares relevó OLEGISAR en el Boletín de Asuntos Entrados en diez años.",
+   "details": [
+    "El máximo anual fue el de 2022, con 65 presentaciones, y el promedio del período es de 37,3 por año."
+   ],
+   "source": "Fuente: relevamiento de OLEGISAR (2023) sobre el BAE de la HCDN"
+  }
+ ],
+ "statement": {
+  "a": "La iniciativa popular obliga al Congreso a darle expreso tratamiento.",
+  "b": "El proyecto del particular depende de que un diputado lo haga suyo."
+ },
+ "cta": {
+  "l1": "Análisis normativo y parlamentario del Observatorio Legislativo Argentino",
+  "l2": "Basado en «Los proyectos de ley de particulares en el Congreso de la Nación», de Tomás Brusco"
+ }
+}
