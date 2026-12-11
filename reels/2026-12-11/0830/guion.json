@@ -1,0 +1,57 @@
+{
+ "slug": "2026-12-11_0830_contratos_turisticos",
+ "theme": "dark",
+ "filename": "Reel_OLEGISAR_2026-12-11_0830_Contratos_turisticos",
+ "articulo": {
+  "url": "https://olegisar.org/los-contratos-turisticos-y-las-problematicas-en-torno-a-ellos/",
+  "titulo": "Los contratos turísticos y las problemáticas en torno a ellos",
+  "autor": "Matías Kehaike"
+ },
+ "hook": {
+  "text": "Derogada la Ley 18.829, el contrato turístico sigue regido por el derecho del consumidor.",
+  "hl": [2, 3, 5, 6, 11, 12, 13],
+  "size": 92
+ },
+ "facts": [
+  {
+   "tag": "DNU 70/2023, ART. 349",
+   "headline": "La Ley 18.829 ya no rige",
+   "details": [
+    "OLEGISAR analizó en 2022 los contratos turísticos con la Ley 18.829 de agentes de viajes, que no definía el contrato. El DNU 70/2023 (B.O. 21/12/2023) derogó esa ley, y el encuadre quedó en el Código Civil y Comercial y en la Ley 24.240."
+   ],
+   "source": "Fuente: DNU 70/2023, art. 349; Res. STAyD 1/2024, considerandos"
+  },
+  {
+   "tag": "CCYC, ARTS. 1092 Y 1093",
+   "headline": "El turista como consumidor",
+   "details": [
+    "El contrato de consumo es el que se celebra entre un consumidor y un proveedor que actúa profesional u ocasionalmente, para adquirir bienes o servicios destinados a uso privado, familiar o social. Kehaike encuadra allí el contrato turístico, junto con el art. 3 de la Ley 24.240."
+   ],
+   "source": "Fuente: CCyC, arts. 1092 y 1093; Ley 24.240, art. 3"
+  },
+  {
+   "tag": "CCYC, ART. 1073",
+   "headline": "Conexidad contractual",
+   "details": [
+    "Hay conexidad cuando dos o más contratos autónomos se vinculan por una finalidad económica común. El paquete vendido a precio global reúne transporte, alojamiento y excursiones en una sola operación económica."
+   ],
+   "source": "Fuente: CCyC, arts. 1073 a 1075"
+  },
+  {
+   "tag": "LEY 24.240, ARTS. 8 Y 37",
+   "headline": "Publicidad que obliga, cláusulas que no valen",
+   "details": [
+    "Las precisiones de la publicidad se tienen por incluidas en el contrato (art. 8). Se tienen por no convenidas las cláusulas que desnaturalicen las obligaciones o limiten la responsabilidad por daños (art. 37, inc. a)."
+   ],
+   "source": "Fuente: Ley 24.240, arts. 8 y 37"
+  }
+ ],
+ "statement": {
+  "a": "Sin régimen especial para las agencias, rige el derecho común del consumo.",
+  "b": "Kehaike sostiene que la responsabilidad del organizador es objetiva y solidaria."
+ },
+ "cta": {
+  "l1": "Análisis normativo y jurisprudencial del Observatorio Legislativo Argentino",
+  "l2": "Basado en «Los contratos turísticos», de Matías Kehaike"
+ }
+}
