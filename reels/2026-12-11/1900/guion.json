@@ -1,0 +1,66 @@
+{
+ "slug": "2026-12-11_1900_regulacion_espacial",
+ "theme": "dark",
+ "filename": "Reel_OLEGISAR_2026-12-11_1900_Regulacion_espacial",
+ "articulo": {
+  "url": "https://olegisar.org/regulacion-espacial-los-satelites-y-su-sostenibilidad-en-el-espacio-desde-el-punto-de-vista-del-derecho-argentino/",
+  "titulo": "Regulación espacial: los satélites y su sostenibilidad en el espacio desde el punto de vista del derecho argentino",
+  "autor": "Abril Villafañe"
+ },
+ "hook": {
+  "text": "Sin ley general de actividades espaciales, el régimen satelital argentino descansa en tratados y leyes sectoriales.",
+  "hl": [
+   1,
+   2,
+   4,
+   5,
+   12,
+   14,
+   15
+  ],
+  "size": 88
+ },
+ "facts": [
+  {
+   "tag": "LEYES 17.989, 23.335 Y 24.158",
+   "headline": "Tres tratados de Naciones Unidas",
+   "details": [
+    "La Argentina aprobó el Tratado del Espacio de 1967 (Ley 17.989), el Convenio sobre la responsabilidad internacional por daños causados por objetos espaciales de 1972 (Ley 23.335) y el Convenio sobre registro de 1975 (Ley 24.158)."
+   ],
+   "source": "Fuente: Leyes 17.989, 23.335 y 24.158"
+  },
+  {
+   "tag": "CONVENIO DE 1972, ARTS. II Y III",
+   "headline": "Responsabilidad absoluta y por culpa",
+   "details": [
+    "El Estado de lanzamiento responde de modo absoluto por los daños que su objeto espacial cause en la superficie de la Tierra o a aeronaves en vuelo. Por los daños causados fuera de la superficie terrestre a otro objeto espacial, responde solo si media culpa."
+   ],
+   "source": "Fuente: Convenio de 1972, arts. II y III; Ley 23.335"
+  },
+  {
+   "tag": "LEY 27.208",
+   "num": "2015-2035",
+   "label": "es el horizonte del Plan Satelital Geoestacionario Argentino aprobado por la Ley 27.208.",
+   "details": [
+    "La ley (B.O. 11/11/2015) declaró de interés nacional el desarrollo de la industria satelital como política de Estado y encomendó el plan a AR-SAT, creada por la Ley 26.092."
+   ],
+   "source": "Fuente: Ley 27.208, arts. 1, 2 y 4; Ley 26.092"
+  },
+  {
+   "tag": "CCYC, ART. 1757",
+   "headline": "Responsabilidad objetiva en el derecho interno",
+   "details": [
+    "Villafañe advierte que el operador puede responder sin que se pruebe culpa. El art. 1757 del CCyC califica de objetiva la responsabilidad por actividades riesgosas, y la autorización administrativa no es eximente."
+   ],
+   "source": "Fuente: Código Civil y Comercial, arts. 1757 y 1758"
+  }
+ ],
+ "statement": {
+  "a": "Los desechos espaciales siguen directrices no vinculantes de la COPUOS.",
+  "b": "La cuestión es si ese marco alcanza sin una ley general."
+ },
+ "cta": {
+  "l1": "Análisis normativo y jurisprudencial del Observatorio Legislativo Argentino",
+  "l2": "Basado en «Regulación espacial», de Abril Villafañe"
+ }
+}

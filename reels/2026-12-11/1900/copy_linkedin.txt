@@ -1,0 +1,15 @@
+Regulación espacial en la Argentina: un régimen de tratados y leyes sectoriales
+
+La Argentina carece de una ley general de actividades espaciales. Sus fuentes son tratados de Naciones Unidas y leyes sectoriales.
+
+En el plano internacional, la Argentina aprobó el Tratado del Espacio de 1967 (Ley 17.989), el Convenio sobre la responsabilidad internacional por daños causados por objetos espaciales de 1972 (Ley 23.335) y el Convenio sobre registro de 1975 (Ley 24.158). El Convenio de 1972 fija un doble estándar. El Estado de lanzamiento responde de modo absoluto por los daños que su objeto espacial cause en la superficie de la Tierra o a aeronaves en vuelo (art. II), y solo por culpa cuando el daño se produce fuera de la superficie terrestre a otro objeto espacial (art. III).
+
+En el plano interno, la Ley 27.208 (B.O. 11/11/2015) declaró de interés nacional el desarrollo de la industria satelital como política de Estado, aprobó el Plan Satelital Geoestacionario Argentino 2015-2035 y encomendó su ejecución a AR-SAT, creada por la Ley 26.092. En materia de daños, el art. 1757 del Código Civil y Comercial califica de objetiva la responsabilidad por actividades riesgosas y excluye la autorización administrativa como eximente. La mitigación de desechos espaciales sigue las directrices de la COPUOS que la Asamblea General de Naciones Unidas hizo suyas en la Resolución 62/217 (2007), sin carácter vinculante.
+
+Para OLEGISAR, la cuestión de técnica legislativa es si ese mosaico alcanza para una actividad, o si corresponde al legislador sancionar un régimen general que ordene autorización, registro, seguros y responsabilidad.
+
+Artículo completo: https://olegisar.org/regulacion-espacial-los-satelites-y-su-sostenibilidad-en-el-espacio-desde-el-punto-de-vista-del-derecho-argentino/ («Regulación espacial: los satélites y su sostenibilidad en el espacio desde el punto de vista del derecho argentino», de Abril Villafañe).
+
+Fuentes: Leyes 17.989, 23.335, 24.158, 26.092 y 27.208; CCyC, arts. 1757 y 1758; A/RES/62/217.
+
+#OLEGISAR #DerechoEspacial #DerechoInternacionalPublico #TecnicaLegislativa #DerechoAdministrativo

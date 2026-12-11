@@ -1,0 +1,62 @@
+{
+ "slug": "2026-12-11_1300_fallo_simon",
+ "theme": "light",
+ "filename": "Reel_OLEGISAR_2026-12-11_1300_Fallo_Simon",
+ "articulo": {
+  "url": "https://olegisar.org/una-lectura-del-fallo-simon-aportes-desde-la-filosofia-del-derecho/",
+  "titulo": "Una lectura del fallo «Simón»: aportes desde la filosofía del derecho",
+  "autor": "Agustina Lara Martínez"
+ },
+ "hook": {
+  "text": "En «Simón», la Corte Suprema declaró inconstitucionales las leyes 23.492 y 23.521.",
+  "hl": [
+   1,
+   6,
+   9,
+   11
+  ],
+  "size": 96
+ },
+ "facts": [
+  {
+   "tag": "CSJN, FALLOS: 328:2056",
+   "headline": "Simón, 14 de junio de 2005",
+   "details": [
+    "Por siete votos contra uno, la Corte declaró la inconstitucionalidad de las leyes 23.492 (Punto Final) y 23.521 (Obediencia Debida), la validez de la Ley 25.779 y, a todo evento, que aquellas leyes son de ningún efecto."
+   ],
+   "source": "Fuente: CSJN, «Simón, Julio Héctor y otros», 14/6/2005"
+  },
+  {
+   "tag": "CN, ARTS. 75 INC. 22 Y 118",
+   "headline": "Jerarquía constitucional y derecho de gentes",
+   "details": [
+    "Desde 1994 los tratados de derechos humanos enumerados en el art. 75 inc. 22 tienen jerarquía constitucional. Junto con el deber estatal de investigar y sancionar, y en varios votos la remisión del art. 118 al derecho de gentes, fundan la decisión."
+   ],
+   "source": "Fuente: Constitución Nacional, arts. 75 inc. 22 y 118"
+  },
+  {
+   "tag": "CORTE IDH, BARRIOS ALTOS",
+   "headline": "Amnistías inadmisibles",
+   "details": [
+    "En la sentencia del 14 de marzo de 2001 (Serie C N° 75, párr. 41), la Corte Interamericana declaró inadmisibles las disposiciones de amnistía, de prescripción y los excluyentes de responsabilidad que impidan investigar violaciones graves de derechos humanos."
+   ],
+   "source": "Fuente: Corte IDH, «Barrios Altos vs. Perú», 14/3/2001"
+  },
+  {
+   "tag": "CSJN, FALLOS: 327:3312",
+   "headline": "Arancibia Clavel, 24 de agosto de 2004",
+   "details": [
+    "Casi diez meses antes, la Corte había afirmado la imprescriptibilidad de los delitos de lesa humanidad. Simón se inscribe en esa línea jurisprudencial y la proyecta sobre las leyes de 1986 y 1987."
+   ],
+   "source": "Fuente: CSJN, «Arancibia Clavel», 24/8/2004"
+  }
+ ],
+ "statement": {
+  "a": "La Corte armonizó el derecho interno con el derecho de gentes.",
+  "b": "Lara Martínez lo justifica con Radbruch y Alexy."
+ },
+ "cta": {
+  "l1": "Análisis normativo y jurisprudencial del Observatorio Legislativo Argentino",
+  "l2": "Basado en «Una lectura del fallo Simón», de Agustina Lara Martínez"
+ }
+}
