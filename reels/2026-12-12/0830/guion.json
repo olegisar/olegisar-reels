@@ -1,0 +1,66 @@
+{
+ "slug": "2026-12-12_0830_consentimiento_informado",
+ "theme": "light",
+ "filename": "Reel_OLEGISAR_2026-12-12_0830_Consentimiento_informado",
+ "articulo": {
+  "url": "https://olegisar.org/la-aceptacion-otorgada-por-el-paciente-frente-a-una-practica-quirurgica/",
+  "titulo": "La aceptación otorgada por el paciente frente a una práctica quirúrgica",
+  "autor": "Santiago Buscalia"
+ },
+ "hook": {
+  "text": "Ante una cirugía, la Ley 26.529 exige consentimiento escrito, y la firma sola no lo perfecciona.",
+  "hl": [
+   2,
+   4,
+   5,
+   7,
+   8,
+   11,
+   12
+  ],
+  "size": 92
+ },
+ "facts": [
+  {
+   "tag": "LEY 26.529, ART. 7",
+   "num": "6",
+   "label": "supuestos del art. 7 exigen forma escrita y suscrita, entre ellos la internación y la intervención quirúrgica.",
+   "details": [
+    "Fuera de ellos el consentimiento es verbal. La Ley 26.742 (B.O. 24/5/2012) agregó el inc. f), que exige un acta firmada por todos los intervinientes en el supuesto del art. 5 inc. g), de enfermedad irreversible, incurable o terminal."
+   ],
+   "source": "Fuente: Ley 26.529, art. 7, texto según Ley 26.742"
+  },
+  {
+   "tag": "LEY 26.529, ART. 5",
+   "headline": "Una declaración de voluntad informada",
+   "details": [
+    "El consentimiento se emite después de recibir información clara, precisa y adecuada sobre el estado de salud, el procedimiento propuesto, sus beneficios, riesgos y alternativas y las consecuencias de no realizarlo. La Ley 26.742 sumó los incisos g) y h)."
+   ],
+   "source": "Fuente: Ley 26.529, art. 5, texto según Ley 26.742; CCyC, art. 59"
+  },
+  {
+   "tag": "RES. SSS 561/2014 Y 784/2014",
+   "headline": "Un modelo bilateral de uso voluntario",
+   "details": [
+    "La Superintendencia de Servicios de Salud aprobó un modelo de consentimiento informado bilateral para prepagas y obras sociales, y la Res. 784/2014 (B.O. 6/5/2014) lo volvió de uso voluntario. Buscalia lo ubica en el modelo informativo de la relación médico-paciente."
+   ],
+   "source": "Fuente: Res. SSS 561/2014, art. 1, texto según Res. SSS 784/2014"
+  },
+  {
+   "tag": "LEY 26.529, ART. 6, Y CCYC, ART. 59",
+   "headline": "Representación y una remisión a ley derogada",
+   "details": [
+    "El art. 6 remite al orden de prelación del art. 21 de la Ley 24.193, que la Ley 27.447 derogó en 2018 sin ajustar esa remisión. El art. 59 del CCyC enumera quiénes pueden consentir en una emergencia si el paciente no puede expresarse."
+   ],
+   "source": "Fuente: Ley 26.529, art. 6; Ley 27.447, art. 71; CCyC, art. 59"
+  }
+ ],
+ "statement": {
+  "a": "Buscalia plantea que el paciente decide desde representaciones sociales previas.",
+  "b": "La cuestión es si el formulario escrito asegura una decisión propia."
+ },
+ "cta": {
+  "l1": "Análisis normativo y jurisprudencial del Observatorio Legislativo Argentino",
+  "l2": "Basado en «La aceptación otorgada por el paciente frente a una práctica quirúrgica», de Santiago Buscalia"
+ }
+}

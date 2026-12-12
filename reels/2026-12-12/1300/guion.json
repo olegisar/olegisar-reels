@@ -1,0 +1,67 @@
+{
+ "slug": "2026-12-12_1300_reconduccion_presupuestaria",
+ "theme": "dark",
+ "filename": "Reel_OLEGISAR_2026-12-12_1300_Reconduccion_presupuestaria",
+ "articulo": {
+  "url": "https://olegisar.org/comentarios-al-dnu-n-331-2022-modificaciones-presupuestarias-en-un-ano-sin-ley-de-presupuesto/",
+  "titulo": "Comentarios al DNU N° 331/2022: modificaciones presupuestarias en un año sin ley de presupuesto",
+  "autor": "Tomás Ignacio Barrionuevo"
+ },
+ "hook": {
+  "text": "Sin presupuesto aprobado, el art. 27 de la Ley 24.156 reconduce el del ejercicio anterior.",
+  "hl": [
+   1,
+   2,
+   4,
+   5,
+   8,
+   9,
+   10
+  ],
+  "size": 94
+ },
+ "facts": [
+  {
+   "tag": "LEY 24.156, ART. 27",
+   "headline": "Reconducción con ajustes del Ejecutivo",
+   "details": [
+    "Si al inicio del ejercicio no hay presupuesto aprobado, rige el del año anterior. El Poder Ejecutivo debe suprimir los recursos que no puedan percibirse de nuevo y los créditos ya cumplidos, e incluir los indispensables para el servicio de la deuda y la continuidad de los servicios."
+   ],
+   "source": "Fuente: Ley 24.156, art. 27, incs. 1 y 2"
+  },
+  {
+   "tag": "LEY 24.156, ART. 37",
+   "num": "5 %",
+   "label": "del monto total aprobado es el tope de las reestructuraciones del Jefe de Gabinete, con un 15 % por finalidad.",
+   "details": [
+    "Rige cuando se incrementan gastos corrientes en detrimento de gastos de capital o de aplicaciones financieras, o cambia la distribución por finalidades. Barrionuevo sostiene que en un presupuesto reconducido esos límites no se aplican."
+   ],
+   "source": "Fuente: Ley 24.156, art. 37, texto según Ley 27.342"
+  },
+  {
+   "tag": "CN, ART. 99 INC. 3; CSJN, «VERROCCHI» (1999)",
+   "headline": "Un DNU sobre un presupuesto reconducido",
+   "details": [
+    "El DNU 331/2022 modificó el presupuesto 2021 reconducido. Barrionuevo lo examina con el estándar de «Verrocchi» (Fallos: 322:1726), que exige la imposibilidad de seguir el trámite ordinario o una urgencia incompatible con sus plazos, y concluye que debió dictarse como decreto autónomo."
+   ],
+   "source": "Fuente: DNU 331/2022; CSJN, Fallos: 322:1726"
+  },
+  {
+   "tag": "LEY 27.701 Y DECRETO 1131/2024",
+   "num": "2",
+   "label": "ejercicios seguidos, 2024 y 2025, se ejecutaron con la ley de presupuesto 2023 reconducida.",
+   "details": [
+    "La prórroga se dispuso por los Decretos 88/2023 y 1131/2024, este último con cita del art. 99 inc. 1 de la Constitución. Para 2026 rige la Ley 27.798 (B.O. 2/1/2026)."
+   ],
+   "source": "Fuente: Decretos 88/2023 y 1131/2024; Ley 27.798"
+  }
+ ],
+ "statement": {
+  "a": "Con Corti, Barrionuevo ve en la reconducción una autorización genérica de gasto.",
+  "b": "La cuestión es qué control conserva el Congreso en ese escenario."
+ },
+ "cta": {
+  "l1": "Análisis normativo y jurisprudencial del Observatorio Legislativo Argentino",
+  "l2": "Basado en «Comentarios al DNU N° 331/2022», de Tomás Ignacio Barrionuevo"
+ }
+}

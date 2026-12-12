@@ -1,0 +1,67 @@
+{
+ "slug": "2026-12-12_1900_precio_contado_tarjeta",
+ "theme": "light",
+ "filename": "Reel_OLEGISAR_2026-12-12_1900_Precio_contado_tarjeta",
+ "articulo": {
+  "url": "https://olegisar.org/diferencia-entre-precio-al-contado-y-con-tarjeta-una-practica-abusiva/",
+  "titulo": "Diferencia entre precio al contado y con tarjeta: una práctica abusiva",
+  "autor": "Matías Kehaike"
+ },
+ "hook": {
+  "text": "Pese al DNU 70/2023, la Ley 25.065 sigue prohibiendo diferenciar precios entre contado y tarjeta.",
+  "hl": [
+   2,
+   3,
+   5,
+   6,
+   9,
+   10,
+   12,
+   14
+  ],
+  "size": 92
+ },
+ "facts": [
+  {
+   "tag": "LEY 25.065, ART. 37 INC. C",
+   "headline": "Un veto parcial superado por insistencia",
+   "details": [
+    "El inciso obliga al proveedor a no efectuar diferencias de precio entre operaciones al contado y con tarjeta. El Decreto 15/99 observó los incisos a) y c), y el Congreso los confirmó por insistencia, según el Mensaje del Senado del 1/9/1999 (B.O. 24/9/1999)."
+   ],
+   "source": "Fuente: Ley 25.065, art. 37; Decreto 15/99, art. 12; CN, art. 83"
+  },
+  {
+   "tag": "RES. SC 51/2017, ART. 1",
+   "headline": "Un solo pago, cualquier medio",
+   "details": [
+    "La Secretaría de Comercio precisó que la prohibición rige en las operaciones en un único pago, en efectivo o con tarjeta de débito, de compra, de crédito u otros medios electrónicos de pago. En las ventas en cuotas puede haber un precio financiado distinto."
+   ],
+   "source": "Fuente: Res. SC 51/2017 (B.O. 25/1/2017), art. 1"
+  },
+  {
+   "tag": "DNU 70/2023, ART. 14",
+   "num": "9",
+   "label": "artículos de la Ley 25.065 derogó el art. 14 del DNU, que además sustituyó otros, como el 15, y suprimió los topes de aranceles.",
+   "details": [
+    "El art. 37 inc. c) quedó fuera de la reforma y conserva su texto, al igual que el art. 1 de la Res. 51/2017 que lo precisa."
+   ],
+   "source": "Fuente: DNU 70/2023 (B.O. 21/12/2023), arts. 14 a 23"
+  },
+  {
+   "tag": "CÁM. CIV. Y COM. DE SALTA (2017)",
+   "headline": "Multa confirmada por un recargo del 10 %",
+   "details": [
+    "En «B., C. E. c/ C. del T. S.R.L.», la Cámara rechazó el recurso contra la sanción a un restaurante que recargaba el pago con tarjeta. La multa se impuso por infracción al art. 19 de la Ley 24.240, y el tribunal tuvo por configurada la diferencia de precio que veda el art. 37 inc. c)."
+   ],
+   "source": "Fuente: Diario Judicial, 24/8/2017"
+  }
+ ],
+ "statement": {
+  "a": "La igualdad de precio sobrevivió a la desregulación de 2023.",
+  "b": "Kehaike reclama más control y sanción de las autoridades de consumo."
+ },
+ "cta": {
+  "l1": "Análisis normativo y jurisprudencial del Observatorio Legislativo Argentino",
+  "l2": "Basado en «Diferencia entre precio al contado y con tarjeta», de Matías Kehaike"
+ }
+}
