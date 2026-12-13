@@ -1,0 +1,68 @@
+{
+ "slug": "2026-12-13_0830_secreto_bancario",
+ "theme": "dark",
+ "filename": "Reel_OLEGISAR_2026-12-13_0830_Secreto_bancario",
+ "articulo": {
+  "url": "https://olegisar.org/el-secreto-bancario/",
+  "titulo": "El secreto bancario",
+  "autor": "Gustavo Ezequiel Zalcman"
+ },
+ "hook": {
+  "text": "El art. 39 de la Ley 21.526 protege solo las operaciones pasivas y enumera cuatro excepciones.",
+  "hl": [
+   1,
+   2,
+   5,
+   6,
+   10,
+   11,
+   14,
+   15
+  ],
+  "size": 82
+ },
+ "facts": [
+  {
+   "tag": "LEY 21.526, ART. 39, SEGÚN LEY 24.144",
+   "headline": "Solo las operaciones pasivas",
+   "details": [
+    "Desde la reforma de la Ley 24.144 (B.O. 22/10/1992), las entidades no pueden revelar las operaciones pasivas que realicen. El texto original vedaba revelar todas las operaciones y las informaciones recibidas de los clientes. El personal debe guardar absoluta reserva."
+   ],
+   "source": "Fuente: Ley 21.526, art. 39, texto según Ley 24.144, art. 3"
+  },
+  {
+   "tag": "LEY 21.526, ART. 39, INCS. A) A D)",
+   "num": "4",
+   "label": "excepciones enumera el art. 39: jueces, BCRA, organismos recaudadores y las propias entidades con autorización del BCRA.",
+   "details": [
+    "Zalcman adhiere a la tesis mayoritaria, según la cual el inc. a) alcanza a toda causa judicial y no solo a las penales o concursales, porque donde la ley no distingue no cabe distinguir."
+   ],
+   "source": "Fuente: Ley 21.526, art. 39"
+  },
+  {
+   "tag": "CSJN, «TABORDA» Y «MARTÍNEZ» (1982)",
+   "headline": "El secreto ante el recurso extraordinario",
+   "details": [
+    "En «Taborda» (Fallos: 304:1817), la Corte equiparó a definitiva la resolución que admite una prueba alcanzada por el secreto y confirmó su producción por el inc. a). En «Martínez» (Fallos: 304:769), descalificó la que solo enunciaba normas procesales sin relacionarlas con el secreto bancario."
+   ],
+   "source": "Fuente: CSJN, Fallos: 304:1817 y 304:769"
+  },
+  {
+   "tag": "BCRA, «SECRETO FINANCIERO», SECCS. 3 Y 4",
+   "num": "10",
+   "label": "días hábiles tiene la entidad para denegar, por nota fundada y con copia al BCRA, un pedido que no encuadre.",
+   "details": [
+    "El texto ordenado, actualizado por la Com. «A» 8131, enumera nueve situaciones especiales sin secreto, entre ellas los pedidos de la UIF (Ley 25.246, art. 14 inc. 1) y de la CNV y la SSN (Ley 26.831, art. 27)."
+   ],
+   "source": "Fuente: BCRA, T.O. «Secreto financiero», Com. «A» 7711 y 8131"
+  }
+ ],
+ "statement": {
+  "a": "Zalcman lee el secreto bancario a la luz del art. 19 de la Constitución.",
+  "b": "Sus excepciones, aunque numerosas, deben respetar las garantías del art. 18."
+ },
+ "cta": {
+  "l1": "Análisis normativo y jurisprudencial del Observatorio Legislativo Argentino",
+  "l2": "Basado en «El secreto bancario», de Gustavo Ezequiel Zalcman"
+ }
+}

@@ -1,0 +1,68 @@
+{
+ "slug": "2026-12-13_1900_comunidad_separacion_de_hecho",
+ "theme": "dark",
+ "filename": "Reel_OLEGISAR_2026-12-13_1900_Comunidad_y_separacion_de_hecho",
+ "articulo": {
+  "url": "https://olegisar.org/hasta-que-la-muerte-nos-separe-y-antes-un-analisis-critico-de-la-retroactividad-de-la-extincion-del-regimen-de-comunidad-en-el-art-480-del-cccn/",
+  "titulo": "Hasta que la muerte nos separe (y antes): Un análisis crítico de la retroactividad de la extinción del régimen de comunidad en el art. 480 del CCCN",
+  "autor": "Matías A. Kehaike C."
+ },
+ "hook": {
+  "text": "El art. 480 CCyC no retrotrae a la separación de hecho la comunidad extinguida por muerte.",
+  "hl": [
+   1,
+   2,
+   3,
+   5,
+   8,
+   9,
+   10,
+   13,
+   14,
+   15
+  ],
+  "size": 92
+ },
+ "facts": [
+  {
+   "tag": "CCYC, ARTS. 475 Y 476",
+   "headline": "La muerte extingue la comunidad",
+   "details": [
+    "La comunidad se extingue por muerte comprobada o presunta, anulación del matrimonio putativo, divorcio, separación judicial de bienes o modificación del régimen convenido. Ante la presunción de fallecimiento, la extinción se retrotrae al día presuntivo."
+   ],
+   "source": "Fuente: CCyC, arts. 475 y 476 (Ley 26.994)"
+  },
+  {
+   "tag": "CCYC, ART. 480, SEGUNDO PÁRRAFO",
+   "headline": "Retroactividad solo ante divorcio o nulidad",
+   "details": [
+    "Si la separación de hecho sin voluntad de unirse precedió a la anulación del matrimonio o al divorcio, la sentencia retrotrae la extinción al día de esa separación. El texto no prevé el supuesto de muerte, y el juez solo puede modificar el efecto por fraude o abuso del derecho."
+   ],
+   "source": "Fuente: CCyC, art. 480"
+  },
+  {
+   "tag": "CCYC, ART. 2437",
+   "headline": "La misma separación excluye la herencia",
+   "details": [
+    "El divorcio, la separación de hecho sin voluntad de unirse y la decisión judicial que implica cese de la convivencia excluyen el derecho hereditario entre cónyuges. La separación produce así efectos sucesorios, aunque no sobre la comunidad."
+   ],
+   "source": "Fuente: CCyC, art. 2437"
+  },
+  {
+   "tag": "CÁM. APEL. CIV., COM., LAB. Y MIN. SANTA ROSA, SALA 1",
+   "headline": "Sin herencia, pero con gananciales",
+   "details": [
+    "En «S., M. J. c/ N., G. V. s/ ordinario» (29/9/2021), la Cámara confirmó la exclusión hereditaria de la cónyuge separada de hecho, pero admitió su participación en los gananciales, porque la comunidad subsistía al tiempo de la muerte."
+   ],
+   "source": "Fuente: Expte. 132258; STJ La Pampa, NDJ N° 31 (2021)"
+  }
+ ],
+ "statement": {
+  "a": "Kehaike sostiene, con Basset y Penayo, que quien puede lo más puede lo menos.",
+  "b": "Propone incluir la muerte en el segundo párrafo del art. 480."
+ },
+ "cta": {
+  "l1": "Análisis normativo y jurisprudencial del Observatorio Legislativo Argentino",
+  "l2": "Basado en «Hasta que la muerte nos separe (y antes)», de Matías A. Kehaike C."
+ }
+}

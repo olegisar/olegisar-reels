@@ -1,0 +1,67 @@
+{
+ "slug": "2026-12-13_1300_procesos_colectivos",
+ "theme": "light",
+ "filename": "Reel_OLEGISAR_2026-12-13_1300_Procesos_colectivos",
+ "articulo": {
+  "url": "https://olegisar.org/que-son-los-procesos-colectivos/",
+  "titulo": "¿Qué son los procesos colectivos?",
+  "autor": "Pablo Fernando Dopazo"
+ },
+ "hook": {
+  "text": "Sin ley general de procesos colectivos, el art. 43 se aplica con «Halabi» y dos acordadas.",
+  "hl": [
+   1,
+   2,
+   4,
+   5,
+   7,
+   8,
+   12,
+   15
+  ],
+  "size": 92
+ },
+ "facts": [
+  {
+   "tag": "CN, ART. 43, SEGUNDO PÁRRAFO",
+   "headline": "Legitimación colectiva desde 1994",
+   "details": [
+    "El afectado, el Defensor del Pueblo y las asociaciones registradas pueden interponer amparo contra cualquier forma de discriminación y en lo relativo al ambiente, la competencia, el usuario y consumidor y los derechos de incidencia colectiva en general."
+   ],
+   "source": "Fuente: Constitución Nacional, art. 43"
+  },
+  {
+   "tag": "CSJN, «HALABI» (24/2/2009)",
+   "num": "3",
+   "label": "categorías de derechos: individuales, de incidencia colectiva sobre bienes colectivos y sobre intereses individuales homogéneos.",
+   "details": [
+    "La Corte retomó la tipología de la disidencia de Lorenzetti en «Mujeres por la Vida» (Fallos: 329:4593). En los homogéneos, un hecho único o continuado lesiona derechos divisibles y configura una causa fáctica común."
+   ],
+   "source": "Fuente: CSJN, Fallos: 332:111, cons. 9 y ss."
+  },
+  {
+   "tag": "ACORDADAS CSJN 32/2014 Y 12/2016",
+   "headline": "Registro público y reglamento de actuación",
+   "details": [
+    "La primera creó el Registro Público de Procesos Colectivos. La segunda aprobó el Reglamento de Actuación, aplicable desde octubre de 2016 en los tribunales nacionales y federales. Excluye los procesos de la Ley 25.675, los de personas privadas de la libertad y los vinculados con procesos penales."
+   ],
+   "source": "Fuente: Ac. 32/2014 (B.O. 3/11/2014); Ac. 12/2016 (B.O. 8/4/2016)"
+  },
+  {
+   "tag": "AC. 12/2016, PUNTO IV",
+   "headline": "Vigente hasta que el Congreso legisle",
+   "details": [
+    "El reglamento rige hasta que el Poder Legislativo sancione una ley sobre estos procesos. La Corte ya había señalado esa necesidad en «Halabi» (cons. 12), y la ley general todavía no se dictó. Dopazo lo llama una «enorme deuda legislativa»."
+   ],
+   "source": "Fuente: Ac. 12/2016, cons. 10 y punto IV"
+  }
+ ],
+ "statement": {
+  "a": "El art. 43 es operativo, y la Corte ordenó su trámite por acordadas.",
+  "b": "Dopazo sostiene que el Congreso debe dictar la ley que el art. 43 reclama."
+ },
+ "cta": {
+  "l1": "Análisis normativo y jurisprudencial del Observatorio Legislativo Argentino",
+  "l2": "Basado en «¿Qué son los procesos colectivos?», de Pablo Fernando Dopazo"
+ }
+}

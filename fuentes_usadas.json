@@ -70,5 +70,29 @@
   "titulo": "Diferencia entre precio al contado y con tarjeta: una práctica abusiva",
   "autor": "Matías Kehaike",
   "slug": "2026-12-12_1900_precio_contado_tarjeta"
+ },
+ {
+  "fecha": "2026-12-13",
+  "franja": "08:30",
+  "url": "https://olegisar.org/el-secreto-bancario/",
+  "titulo": "El secreto bancario",
+  "autor": "Gustavo Ezequiel Zalcman",
+  "slug": "2026-12-13_0830_secreto_bancario"
+ },
+ {
+  "fecha": "2026-12-13",
+  "franja": "13:00",
+  "url": "https://olegisar.org/que-son-los-procesos-colectivos/",
+  "titulo": "¿Qué son los procesos colectivos?",
+  "autor": "Pablo Fernando Dopazo",
+  "slug": "2026-12-13_1300_procesos_colectivos"
+ },
+ {
+  "fecha": "2026-12-13",
+  "franja": "19:00",
+  "url": "https://olegisar.org/hasta-que-la-muerte-nos-separe-y-antes-un-analisis-critico-de-la-retroactividad-de-la-extincion-del-regimen-de-comunidad-en-el-art-480-del-cccn/",
+  "titulo": "Hasta que la muerte nos separe (y antes): Un análisis crítico de la retroactividad de la extinción del régimen de comunidad en el art. 480 del CCCN",
+  "autor": "Matías A. Kehaike C.",
+  "slug": "2026-12-13_1900_comunidad_separacion_de_hecho"
  }
 ]
