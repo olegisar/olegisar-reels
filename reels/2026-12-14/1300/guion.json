@@ -1,0 +1,66 @@
+{
+ "slug": "2026-12-14_1300_internacion_involuntaria",
+ "theme": "dark",
+ "filename": "Reel_OLEGISAR_2026-12-14_1300_Internacion_involuntaria",
+ "articulo": {
+  "url": "https://olegisar.org/hacia-un-paradigma-situacional-en-el-campo-de-la-salud-mental/",
+  "titulo": "Hacia un paradigma situacional en el campo de la salud mental",
+  "autor": "Aníbal Areco, Juan Manuel Areco y Maximiliano Luna"
+ },
+ "hook": {
+  "text": "La internación involuntaria exige riesgo cierto e inminente, y el Senado aprobó cambiar ese estándar.",
+  "hl": [
+   1,
+   2,
+   4,
+   5,
+   6,
+   7,
+   10,
+   14
+  ],
+  "size": 84
+ },
+ "facts": [
+  {
+   "tag": "CÓDIGO CIVIL, ART. 482 (LEY 340 Y LEY 17.711)",
+   "headline": "Del temor a un daño al dictamen médico",
+   "details": [
+    "El texto de Vélez Sarsfield solo admitía privar de libertad al demente si era de temer que se dañara a sí mismo o a otros. La Ley 17.711 (1968) sumó la internación por autoridad policial con dictamen del médico oficial y un defensor especial."
+   ],
+   "source": "Fuente: Código Civil, art. 482; Ley 17.711"
+  },
+  {
+   "tag": "LEY 26.657, ARTS. 5, 20 Y 44",
+   "headline": "El diagnóstico no autoriza a presumir riesgo",
+   "details": [
+    "El art. 5 impide presumir riesgo de daño o incapacidad a partir de un diagnóstico. El art. 20 admite la internación involuntaria como recurso excepcional ante riesgo cierto e inminente, con dictamen de dos profesionales de distintas disciplinas. El art. 44 derogó la Ley 22.914."
+   ],
+   "source": "Fuente: Ley 26.657 (2010); CCyC, art. 41, inc. b"
+  },
+  {
+   "tag": "DECRETO 603/2013, ANEXO I, ART. 20",
+   "headline": "Un daño «verdadero, seguro e indubitable»",
+   "details": [
+    "La reglamentación define el riesgo cierto e inminente como la contingencia o proximidad de un daño ya conocido como verdadero, seguro e indubitable para la vida o la integridad física. Los autores advierten que la expresión legal pretende dar certeza a un concepto probabilístico."
+   ],
+   "source": "Fuente: Decreto 603/2013 (B.O. 29/5/2013)"
+  },
+  {
+   "tag": "SENADO, MEDIA SANCIÓN DEL 30/10/2026",
+   "headline": "De riesgo cierto e inminente a riesgo grave",
+   "details": [
+    "El proyecto PE-99/26, aprobado por 42 votos a 21, sustituye el estándar del art. 20 por el de riesgo grave de daño para la vida o la integridad física. Está en comisiones de Diputados, y hasta su sanción y publicación rige el texto de 2010."
+   ],
+   "source": "Fuente: H. Senado, Expte. PE-99/26"
+  }
+ ],
+ "statement": {
+  "a": "Los autores proponen pasar del riesgo a la situación concreta de la persona.",
+  "b": "Lo llaman paradigma situacional."
+ },
+ "cta": {
+  "l1": "Análisis normativo y jurisprudencial del Observatorio Legislativo Argentino",
+  "l2": "Basado en «Hacia un paradigma situacional en el campo de la salud mental», de A. Areco, J. M. Areco y M. Luna"
+ }
+}

@@ -1,0 +1,67 @@
+{
+ "slug": "2026-12-14_1900_regimen_dnu",
+ "theme": "light",
+ "filename": "Reel_OLEGISAR_2026-12-14_1900_Regimen_de_los_DNU",
+ "articulo": {
+  "url": "https://olegisar.org/modificacion-de-la-ley-26-122-sobre-regulacion-de-los-decretos-de-necesidad-y-urgencia-dnu-posible-politica-de-estado/",
+  "titulo": "Modificación de la Ley 26.122 sobre regulación de los decretos de necesidad y urgencia (DNU): ¿posible política de Estado?",
+  "autor": "Thiago Curvalán"
+ },
+ "hook": {
+  "text": "Con la Ley 26.122, un DNU sigue vigente salvo que ambas Cámaras lo rechacen expresamente.",
+  "hl": [
+   2,
+   3,
+   5,
+   6,
+   7,
+   10,
+   11,
+   13,
+   14
+  ],
+  "size": 92
+ },
+ "facts": [
+  {
+   "tag": "CSJN, «VERROCCHI» (19/8/1999)",
+   "headline": "Dos supuestos habilitantes",
+   "details": [
+    "La Corte sostuvo que el Poder Ejecutivo solo puede ejercer facultades legislativas si es imposible dictar la ley por el trámite ordinario o si la situación exige una solución inmediata, en un plazo incompatible con el trámite normal de las leyes."
+   ],
+   "source": "Fuente: CSJN, Fallos: 322:1726; CN, art. 99, inc. 3"
+  },
+  {
+   "tag": "LEY 26.122, ARTS. 19, 22 Y 23",
+   "headline": "Pronunciamiento expreso y sin enmiendas",
+   "details": [
+    "La Comisión Bicameral Permanente dictamina en diez días hábiles. Cada Cámara se pronuncia por resolución expresa, conforme al art. 82 CN, y no puede introducir enmiendas, agregados ni supresiones al texto del Poder Ejecutivo."
+   ],
+   "source": "Fuente: Ley 26.122 (sancionada el 20/7/2006)"
+  },
+  {
+   "tag": "LEY 26.122, ART. 24",
+   "headline": "Derogación solo por rechazo de ambas Cámaras",
+   "details": [
+    "El rechazo por ambas Cámaras implica la derogación del decreto, quedando a salvo los derechos adquiridos durante su vigencia. La ley no fija plazo para el pronunciamiento, y el silencio del Congreso no afecta su vigencia."
+   ],
+   "source": "Fuente: Ley 26.122, art. 24"
+  },
+  {
+   "tag": "REFORMA, MEDIA SANCIÓN DEL SENADO (4/9/2025)",
+   "headline": "Faltaron dos votos en Diputados",
+   "details": [
+    "El proyecto exigía unicidad de materia, aprobación expresa de ambas Cámaras en 90 días y derogación por rechazo de una sola. En Diputados, el art. 3 obtuvo 127 votos y no alcanzó los 129 exigidos, y el expediente volvió al Senado, donde sigue en comisión."
+   ],
+   "source": "Fuente: HCDN, sesión del 8/10/2025; Expte. CD-53/25"
+  }
+ ],
+ "statement": {
+  "a": "Curvalán propone que el Congreso pueda modificar los DNU y no solo aprobarlos o rechazarlos.",
+  "b": "Quien puede crear la ley también puede modificarla."
+ },
+ "cta": {
+  "l1": "Análisis normativo y jurisprudencial del Observatorio Legislativo Argentino",
+  "l2": "Basado en «Modificación de la Ley 26.122 sobre regulación de los DNU», de Thiago Curvalán"
+ }
+}

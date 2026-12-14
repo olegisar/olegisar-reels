@@ -1,0 +1,66 @@
+{
+ "slug": "2026-12-14_0830_boleta_unica",
+ "theme": "light",
+ "filename": "Reel_OLEGISAR_2026-12-14_0830_Boleta_unica_de_papel",
+ "articulo": {
+  "url": "https://olegisar.org/el-debate-acerca-del-diseno-de-la-boleta-unica-de-papel/",
+  "titulo": "El debate acerca del diseño de la boleta única de papel",
+  "autor": "Oscar Blando"
+ },
+ "hook": {
+  "text": "La Ley 27.781 unificó categorías en una boleta única sin casillero de lista completa.",
+  "hl": [
+   1,
+   2,
+   4,
+   7,
+   8,
+   10,
+   12,
+   13
+  ],
+  "size": 92
+ },
+ "facts": [
+  {
+   "tag": "LEY 27.781, ART. 2 (CEN, ART. 62 BIS)",
+   "headline": "Filas por cargo, columnas por agrupación",
+   "details": [
+    "La boleta incluye todas las categorías de la elección, en franjas horizontales por cargo y columnas verticales por agrupación, con un casillero por categoría. El inciso 10 dispone que no contendrá casillero para votar por lista completa."
+   ],
+   "source": "Fuente: Ley 27.781 (B.O. 18/10/2024), art. 2"
+  },
+  {
+   "tag": "EL ANÁLISIS DE OLEGISAR (2024)",
+   "headline": "Córdoba y Mendoza frente a Santa Fe",
+   "details": [
+    "Blando advirtió que la boleta que concentra todas las categorías favorece el arrastre, y que el diseño santafesino, con una boleta por categoría, facilita el voto cruzado. En las PASO 2023 del Departamento Rosario, una boleta unificada habría reunido 142 candidatos."
+   ],
+   "source": "Fuente: O. Blando, OLEGISAR, 15/9/2024"
+  },
+  {
+   "tag": "CEN, ART. 62 TER; CNE, ACORDADA EXTRAORDINARIA 40/2025",
+   "headline": "Un modelo base para todos los distritos",
+   "details": [
+    "La Cámara Nacional Electoral fija el modelo base y cada Junta Electoral Nacional lo adapta a la oferta de su distrito. Para 2025, la Acordada 40 reservó la primera fila al Senado y la segunda a diputados."
+   ],
+   "source": "Fuente: CEN, art. 62 ter; CNE, Acordada 40 (24/4/2025)"
+  },
+  {
+   "tag": "SENADO, MEDIA SANCIÓN DEL 26/11/2026",
+   "headline": "El proyecto reincorpora la lista completa",
+   "details": [
+    "La reforma electoral aprobada por el Senado por 43 votos a 29 mantiene la boleta única e incorpora un casillero para votar la lista completa de una agrupación. Obtuvo dictamen de mayoría en Diputados el 2/12/2026."
+   ],
+   "source": "Fuente: H. Senado, sesión del 26/11/2026; La Nación, 2/12/2026"
+  }
+ ],
+ "statement": {
+  "a": "La boleta única es un instrumento de votación y no todo el sistema electoral.",
+  "b": "Su diseño incide en el peso del arrastre entre categorías."
+ },
+ "cta": {
+  "l1": "Análisis normativo y jurisprudencial del Observatorio Legislativo Argentino",
+  "l2": "Basado en «El debate acerca del diseño de la boleta única de papel», de Oscar Blando"
+ }
+}
