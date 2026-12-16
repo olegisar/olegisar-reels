@@ -1,0 +1,67 @@
+{
+ "slug": "2026-12-16_1900_contactless_identidad",
+ "theme": "light",
+ "filename": "Reel_OLEGISAR_2026-12-16_1900_Pagos_contactless_e_identidad",
+ "articulo": {
+  "url": "https://olegisar.org/la-regulacion-de-los-pagos-contactless-en-argentina-coherencias-vacios-y-efectos-de-una-normativa-dictada-con-urgencia/",
+  "titulo": "La regulación de los pagos «contactless» en Argentina: una normativa dictada con urgencia",
+  "autor": "Matías A. Kehaike C."
+ },
+ "hook": {
+  "text": "La Res. 87/2024 regula el POS, pero no deroga el deber legal de verificar la identidad.",
+  "hl": [
+   1,
+   2,
+   5,
+   7,
+   8,
+   10,
+   11,
+   13,
+   15
+  ],
+  "size": 92
+ },
+ "facts": [
+  {
+   "tag": "LEY 25.065, ART. 37, INC. B",
+   "headline": "Verificar siempre la identidad",
+   "details": [
+    "El proveedor está obligado a «verificar siempre la identidad del portador de la tarjeta de crédito que se le presente». El DNU 70/2023 reformó numerosos artículos de la ley, pero no alteró el art. 37."
+   ],
+   "source": "Fuente: Ley 25.065 (B.O. 14/1/1999), texto actualizado"
+  },
+  {
+   "tag": "RES. SC 87/2024, ARTS. 1 A 4",
+   "headline": "Custodia de la tarjeta durante el pago",
+   "details": [
+    "El comercio debe disponer el POS de modo que el consumidor no pierda el control de su tarjeta hasta finalizar la operación. Rige desde su publicación, con 180 días de adecuación y las sanciones del art. 47 de la Ley 24.240, y nada dice sobre el DNI."
+   ],
+   "source": "Fuente: Res. SC 87/2024, B.O. 12/3/2024"
+  },
+  {
+   "tag": "JERARQUÍA NORMATIVA",
+   "headline": "Una resolución no deroga una ley",
+   "details": [
+    "Kehaike sostiene que la Res. 87/2024, norma infralegal, complementa en lo operativo a la Ley 25.065 y no puede modificar el deber del art. 37, inc. b, por lo que su silencio sobre el DNI no equivale a suprimirlo."
+   ],
+   "source": "Fuente: M. A. Kehaike C., OLEGISAR (15/8/2026)"
+  },
+  {
+   "tag": "LEY 15.531 (PROV. DE BUENOS AIRES)",
+   "headline": "Autoservicio del POS y exhibición del DNI",
+   "details": [
+    "Permite al usuario operar el POS sin entregar tarjeta ni DNI y conserva la exhibición para verificar identidad. Kehaike propone una lectura finalista que limite esa exigencia a los pagos que no son sin contacto."
+   ],
+   "source": "Fuente: Ley 15.531, B.O. bonaerense 14/10/2025"
+  }
+ ],
+ "statement": {
+  "a": "En principio, el deber de verificar la identidad rige también en el pago sin contacto.",
+  "b": "Kehaike propone graduarlo por monto en una futura reglamentación."
+ },
+ "cta": {
+  "l1": "Análisis normativo del Observatorio Legislativo Argentino",
+  "l2": "Basado en «La regulación de los pagos “contactless”», de Matías A. Kehaike C."
+ }
+}
