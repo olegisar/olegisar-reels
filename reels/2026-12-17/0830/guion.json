@@ -1,0 +1,67 @@
+{
+ "slug": "2026-12-17_0830_ius_cogens",
+ "theme": "dark",
+ "filename": "Reel_OLEGISAR_2026-12-17_0830_Ius_cogens",
+ "articulo": {
+  "url": "https://olegisar.org/el-ius-cogens-en-la-jurisprudencia-internacional/",
+  "titulo": "El «ius cogens» en la jurisprudencia internacional",
+  "autor": "Tomás Brusco"
+ },
+ "hook": {
+  "text": "La Convención de Viena (art. 53) declara nulo ab initio el tratado opuesto al ius cogens.",
+  "hl": [
+   1,
+   3,
+   4,
+   5,
+   7,
+   8,
+   9,
+   14,
+   15
+  ],
+  "size": 92
+ },
+ "facts": [
+  {
+   "tag": "CONVENCIÓN DE VIENA DE 1969, ARTS. 53 Y 64",
+   "headline": "Nulidad originaria y ius cogens superveniente",
+   "details": [
+    "Es nulo el tratado que, al celebrarse, se oponga a una norma aceptada y reconocida por la comunidad internacional de Estados en su conjunto como norma que no admite acuerdo en contrario. Si surge una nueva norma imperativa, el tratado en oposición se convierte en nulo y termina (art. 64)."
+   ],
+   "source": "Fuente: CVDT, arts. 53 y 64; aprobada por Ley 19.865 (1972)"
+  },
+  {
+   "tag": "CIJ, «BARCELONA TRACTION» (5/2/1970)",
+   "headline": "Obligaciones erga omnes",
+   "details": [
+    "La Corte distinguió las obligaciones hacia la comunidad internacional en su conjunto y citó la proscripción de la agresión y del genocidio y la protección frente a la esclavitud y la discriminación racial. Brusco recuerda que toda norma imperativa genera obligaciones erga omnes, pero no toda obligación erga omnes proviene del ius cogens."
+   ],
+   "source": "Fuente: CIJ, Reports 1970, párrs. 33 y 34"
+  },
+  {
+   "tag": "TPIY, «FURUNDZIJA» (10/12/1998)",
+   "headline": "Rango superior a tratados y costumbre",
+   "details": [
+    "El Tribunal calificó la prohibición de la tortura como ius cogens, con jerarquía superior al derecho convencional y a la costumbre «ordinaria», y sostuvo que deslegitima internacionalmente todo acto legislativo, administrativo o judicial que la autorice."
+   ],
+   "source": "Fuente: TPIY, IT-95-17/1-T, párrs. 153 y 155"
+  },
+  {
+   "tag": "CORTE IDH, OC-18/03 Y «LA CANTUTA»",
+   "headline": "Igualdad y desaparición forzada",
+   "details": [
+    "En la OC-18/03 (17/9/2003) ubicó en el ius cogens el principio de igualdad y no discriminación. En «La Cantuta» (29/11/2006) hizo lo propio con la prohibición de la desaparición forzada y el deber correlativo de investigarla y sancionarla."
+   ],
+   "source": "Fuente: Corte IDH, OC-18/03, párr. 101; Serie C N° 162, párr. 157"
+  }
+ ],
+ "statement": {
+  "a": "La CDI enumeró en 2022 ocho normas imperativas, sin carácter exhaustivo.",
+  "b": "Su contenido lo precisan, sobre todo, los tribunales internacionales."
+ },
+ "cta": {
+  "l1": "Análisis normativo y jurisprudencial del Observatorio Legislativo Argentino",
+  "l2": "Basado en «El ius cogens en la jurisprudencia internacional», de Tomás Brusco"
+ }
+}

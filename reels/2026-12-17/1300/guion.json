@@ -1,0 +1,66 @@
+{
+ "slug": "2026-12-17_1300_regularizacion_dominial",
+ "theme": "light",
+ "filename": "Reel_OLEGISAR_2026-12-17_1300_Regularizacion_dominial",
+ "articulo": {
+  "url": "https://olegisar.org/ley-24-374-de-inmuebles-una-ley-nacional-y-veinticuatro-realidades-distintas/",
+  "titulo": "Ley 24.374 de inmuebles: una Ley nacional y veinticuatro realidades distintas",
+  "autor": "Sonia Florencia Anauati"
+ },
+ "hook": {
+  "text": "Con la Ley 24.374, la inscripción registral se convierte en dominio perfecto a los diez años.",
+  "hl": [
+   2,
+   3,
+   5,
+   6,
+   10,
+   11,
+   14,
+   15
+  ],
+  "size": 92
+ },
+ "facts": [
+  {
+   "tag": "LEY 24.374, ART. 1 (LEYES 26.493 Y 27.118)",
+   "headline": "Tres años de posesión antes del 1/1/2009",
+   "details": [
+    "Exige posesión pública, pacífica y continua, con causa lícita, de inmuebles urbanos edificados cuyo destino principal sea casa habitación única y permanente. Desde 2015 alcanza también a los agricultores familiares respecto del inmueble rural donde residen y producen."
+   ],
+   "source": "Fuente: Ley 24.374 (B.O. 27/9/1994), texto actualizado"
+  },
+  {
+   "tag": "LEY 24.374, ART. 6",
+   "headline": "Un procedimiento administrativo y notarial",
+   "details": [
+    "La escribanía cita al titular de dominio y publica edictos por tres días. Sin oposición en 30 días, se labra la escritura y se inscribe. La oposición del titular o de terceros interrumpe el trámite, salvo que se funde en saldo de precio o en impugnaciones al procedimiento."
+   ],
+   "source": "Fuente: Ley 24.374, art. 6, incs. d) a g)"
+  },
+  {
+   "tag": "LEY 24.374, ART. 8 (LEY 25.797)",
+   "headline": "Conversión de pleno derecho",
+   "details": [
+    "La inscripción se convierte en dominio perfecto a los diez años de su registración. Hasta entonces, el titular y quienes se consideren con derecho pueden ejercer las acciones que correspondan, incluida la expropiación inversa."
+   ],
+   "source": "Fuente: Ley 25.797 (B.O. 18/11/2003)"
+  },
+  {
+   "tag": "LEY 24.374, ART. 5",
+   "headline": "Una ley nacional, veinticuatro realidades distintas",
+   "details": [
+    "Cada jurisdicción designa la autoridad de aplicación y dicta las normas reglamentarias. Anauati advierte que en algunas provincias la aplicación es casi nula y que alguna jurisdicción previó supuestos que la ley no cubre, como varias familias en una misma parcela."
+   ],
+   "source": "Fuente: Ley 24.374, arts. 5 y 10"
+  }
+ ],
+ "statement": {
+  "a": "El art. 8 consolida el dominio por el solo paso del tiempo.",
+  "b": "Su eficacia depende de la reglamentación de cada jurisdicción."
+ },
+ "cta": {
+  "l1": "Análisis normativo y jurisprudencial del Observatorio Legislativo Argentino",
+  "l2": "Basado en «Ley 24.374 de inmuebles», de Sonia Florencia Anauati"
+ }
+}

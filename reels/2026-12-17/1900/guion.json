@@ -1,0 +1,67 @@
+{
+ "slug": "2026-12-17_1900_legislatura_santa_fe",
+ "theme": "dark",
+ "filename": "Reel_OLEGISAR_2026-12-17_1900_Legislatura_de_Santa_Fe",
+ "articulo": {
+  "url": "https://olegisar.org/recomendaciones-de-olegisar-a-la-convencion-constituyente-de-la-provincia-de-santa-fe/",
+  "titulo": "Recomendaciones de OLEGISAR a la Convención Constituyente de la Provincia de Santa Fe",
+  "autor": "Equipo de OLEGISAR"
+ },
+ "hook": {
+  "text": "Santa Fe suprimió en 2025 la inmunidad de proceso y la prima de 28 bancas.",
+  "hl": [
+   0,
+   1,
+   4,
+   6,
+   7,
+   8,
+   11,
+   13,
+   14
+  ],
+  "size": 92
+ },
+ "facts": [
+  {
+   "tag": "CONSTITUCIÓN DE SANTA FE 2025, ART. 86",
+   "headline": "La inmunidad de arresto no implica la de proceso",
+   "details": [
+    "El art. 51 de 1962 exigía autorización de dos tercios para someter a proceso penal a un legislador. Hoy esa mayoría solo se requiere para arrestarlo, y no hace falta ante condena firme a pena privativa de libertad por delito doloso. OLEGISAR había propuesto suprimir la inmunidad de proceso."
+   ],
+   "source": "Fuente: Const. Santa Fe (B.O. 11/9/2025), art. 86; Const. 1962, art. 51"
+  },
+  {
+   "tag": "ART. 67 (ANTES, ART. 32)",
+   "headline": "Representación proporcional en distrito único",
+   "details": [
+    "La Constitución de 1962 asignaba 28 de las 50 bancas al partido más votado. El nuevo texto adopta, como había recomendado OLEGISAR, la representación proporcional con paridad de género, y agrega el piso de votos que fije la ley para acceder a bancas."
+   ],
+   "source": "Fuente: Const. Santa Fe 2025, art. 67; Const. 1962, art. 32"
+  },
+  {
+   "tag": "ART. 89, INC. 5",
+   "headline": "Acuerdo tácito a los 45 días",
+   "details": [
+    "Como regla, el acuerdo de la Asamblea Legislativa para designar magistrados, fiscales, defensores y funcionarios se entiende prestado si no se expide en 45 días, frente al mes que preveía el texto de 1962. OLEGISAR había propuesto la solución inversa, tenerlo por denegado a los 30 días."
+   ],
+   "source": "Fuente: Const. Santa Fe 2025, art. 89, inc. 5; Const. 1962, art. 54, inc. 5"
+  },
+  {
+   "tag": "ARTS. 69 Y 75",
+   "headline": "Reelección limitada y sesiones más extensas",
+   "details": [
+    "Los diputados son reelegibles una sola vez de manera consecutiva. Las sesiones ordinarias corren del 15 de febrero al 30 de noviembre, cuando en 1962 iban del 1 de mayo al 31 de octubre. OLEGISAR había propuesto extenderlas hasta el 15 de diciembre."
+   ],
+   "source": "Fuente: Const. Santa Fe 2025, arts. 69 y 75; Const. 1962, art. 40"
+  }
+ ],
+ "statement": {
+  "a": "La reforma adoptó la proporcionalidad y el fin de la inmunidad de proceso.",
+  "b": "Mantuvo el acuerdo tácito que OLEGISAR proponía invertir."
+ },
+ "cta": {
+  "l1": "Análisis normativo y jurisprudencial del Observatorio Legislativo Argentino",
+  "l2": "Basado en «Recomendaciones de OLEGISAR a la Convención Constituyente de Santa Fe»"
+ }
+}
