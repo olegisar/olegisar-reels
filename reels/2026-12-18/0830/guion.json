@@ -1,0 +1,66 @@
+{
+ "slug": "2026-12-18_0830_mocion_de_censura",
+ "theme": "light",
+ "filename": "Reel_OLEGISAR_2026-12-18_0830_Mocion_de_censura",
+ "articulo": {
+  "url": "https://olegisar.org/mocion-de-censura/",
+  "titulo": "Moción de censura",
+  "autor": "Matías Baygorri"
+ },
+ "hook": {
+  "text": "La moción de censura permite remover al jefe de Gabinete por mayoría absoluta de cada Cámara.",
+  "hl": [
+   1,
+   2,
+   3,
+   5,
+   11,
+   12,
+   15
+  ],
+  "size": 92
+ },
+ "facts": [
+  {
+   "tag": "CN, ART. 101 (REFORMA DE 1994)",
+   "headline": "Dos etapas y dos mayorías",
+   "details": [
+    "La interpelación a los efectos de la moción de censura requiere la mayoría absoluta de la totalidad de los miembros de cualquiera de las Cámaras. La remoción exige la mayoría absoluta de los miembros de cada una. Bidart Campos lo llamó desdoblamiento procedimental."
+   ],
+   "source": "Fuente: Constitución Nacional, art. 101"
+  },
+  {
+   "tag": "CN, ARTS. 53 Y 59",
+   "headline": "Frente al juicio político",
+   "details": [
+    "El juicio político exige causa (mal desempeño, delito en el ejercicio de las funciones o crímenes comunes), acusación de Diputados por dos tercios de los miembros presentes y condena del Senado por igual mayoría. El art. 101 no enumera causales, porque se trata de responsabilidad política."
+   ],
+   "source": "Fuente: Constitución Nacional, arts. 53, 59 y 101"
+  },
+  {
+   "tag": "DISPOSICIÓN TRANSITORIA DUODÉCIMA",
+   "num": "0",
+   "label": "jefes de Gabinete removidos por moción de censura desde que el art. 101 entró en vigencia, el 8 de julio de 1995.",
+   "details": [
+    "Hubo pedidos de interpelación en ambas Cámaras, pero ninguno terminó con la aprobación de una moción de censura."
+   ],
+   "source": "Fuente: CN, disp. trans. 12ª; Dirección de Información Parlamentaria (HCDN)"
+  },
+  {
+   "tag": "REGLAMENTO HCDN, ARTS. 134 Y 147",
+   "headline": "Un instituto sin reglamentación",
+   "details": [
+    "Ninguna ley ni reglamento de las Cámaras regula el trámite de la interpelación del art. 101. En la práctica, los pedidos tramitan como proyectos de resolución y, sin despacho de comisión, su tratamiento sobre tablas exige dos tercios de los votos emitidos."
+   ],
+   "source": "Fuente: Reglamento HCDN, arts. 134 y 147"
+  }
+ ],
+ "statement": {
+  "a": "El art. 101 fijó mayorías distintas y, en general, menos exigentes que las del juicio político.",
+  "b": "La reglamentación del procedimiento sigue pendiente en el Congreso."
+ },
+ "cta": {
+  "l1": "Análisis normativo y jurisprudencial del Observatorio Legislativo Argentino",
+  "l2": "Basado en «Moción de censura», de Matías Baygorri"
+ }
+}
