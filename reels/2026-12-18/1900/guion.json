@@ -1,0 +1,65 @@
+{
+ "slug": "2026-12-18_1900_alcohol_cero_federalismo",
+ "theme": "light",
+ "filename": "Reel_OLEGISAR_2026-12-18_1900_Alcohol_cero_y_adhesion_provincial",
+ "articulo": {
+  "url": "https://olegisar.org/los-riesgos-del-consumo-excesivo-de-alcohol-para-la-salud-y-su-impacto-legal/",
+  "titulo": "Los riesgos del consumo excesivo de alcohol para la salud y su impacto legal",
+  "autor": "Matías Kehaike y Franco Ercolino"
+ },
+ "hook": {
+  "text": "La Ley 27.714 fijó alcoholemia cero, pero su alcance depende de la adhesión de cada provincia.",
+  "hl": [
+   1,
+   2,
+   4,
+   5,
+   12,
+   15
+  ],
+  "size": 92
+ },
+ "facts": [
+  {
+   "tag": "LEY 27.714 (B.O. 3/5/2023)",
+   "headline": "Nuevo art. 48, inc. a), de la Ley 24.449",
+   "details": [
+    "Prohíbe conducir cualquier tipo de vehículo con una alcoholemia superior a cero miligramos por litro de sangre. El texto anterior admitía hasta 500 mg para automóviles y 200 mg para motocicletas, y ya fijaba cero para el transporte de pasajeros, de menores y de carga."
+   ],
+   "source": "Fuente: Ley 27.714 (sanc. 13/4/2023); Ley 24.449, art. 48, inc. a)"
+  },
+  {
+   "tag": "LEY 24.449, ARTS. 1 Y 91",
+   "headline": "Una ley federal de adhesión",
+   "details": [
+    "La ley rige por sí misma en la jurisdicción federal, como las rutas nacionales. Las provincias y los municipios pueden adherir, y varias adhesiones valen solo en cuanto no se opongan a la ley local. El poder de policía del tránsito local sigue siendo provincial o de la Ciudad (arts. 121, 122 y 129 CN)."
+   ],
+   "source": "Fuente: Ley 24.449, arts. 1 y 91; CN, arts. 121, 122 y 129"
+  },
+  {
+   "tag": "AGENCIA NACIONAL DE SEGURIDAD VIAL",
+   "num": "18",
+   "label": "provincias aplican alcoholemia cero en sus rutas provinciales.",
+   "details": [
+    "La Ciudad de Buenos Aires, Santa Fe, Mendoza, Misiones, Corrientes y San Juan mantienen 0,5 g/l para automóviles particulares en su normativa general, aunque algunas ciudades aplican el cero por ordenanza."
+   ],
+   "source": "Fuente: ANSV (relevamiento informado en diciembre de 2025)"
+  },
+  {
+   "tag": "BUENOS AIRES Y CÓRDOBA",
+   "headline": "Leyes propias de alcohol cero",
+   "details": [
+    "Varias provincias adoptaron el cero por ley local, incluso antes de la norma nacional, como Buenos Aires con la Ley 15.402, que lo incorporó al Código de Tránsito provincial (Ley 13.927), y Córdoba con la Ley 10.181."
+   ],
+   "source": "Fuente: Ley 15.402 (PBA); Ley 10.181 (Córdoba); ANSV"
+  }
+ ],
+ "statement": {
+  "a": "La reforma nacional rige en las rutas nacionales y donde la ley local la recepta.",
+  "b": "El límite de alcohol en sangre todavía cambia según la jurisdicción."
+ },
+ "cta": {
+  "l1": "Análisis normativo y jurisprudencial del Observatorio Legislativo Argentino",
+  "l2": "Basado en «Los riesgos del consumo excesivo de alcohol para la salud y su impacto legal»"
+ }
+}

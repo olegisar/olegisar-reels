@@ -1,0 +1,65 @@
+{
+ "slug": "2026-12-18_1300_alimentos_hijo_mayor_discapacidad",
+ "theme": "dark",
+ "filename": "Reel_OLEGISAR_2026-12-18_1300_Alimentos_hijo_mayor_con_discapacidad",
+ "articulo": {
+  "url": "https://olegisar.org/alimentos-a-favor-de-hijos-e-hijas-mayores-de-edad-con-discapacidad/",
+  "titulo": "Alimentos a favor de hijos e hijas mayores de edad con discapacidad",
+  "autor": "Noelia Malvina Cofré"
+ },
+ "hook": {
+  "text": "Distintos tribunales extendieron más allá de los 21 años los alimentos al hijo con discapacidad.",
+  "hl": [
+   2,
+   7,
+   8,
+   10,
+   12,
+   13,
+   14
+  ],
+  "size": 92
+ },
+ "facts": [
+  {
+   "tag": "CCYC, ARTS. 658 Y 663",
+   "headline": "El límite legal de 21 o 25 años",
+   "details": [
+    "La obligación alimentaria de los progenitores se extiende hasta los 21 años, salvo que el hijo mayor cuente con recursos suficientes, y subsiste hasta los 25 si la capacitación le impide sostenerse. El Código no prevé el caso del hijo mayor con discapacidad que no puede proveerse su sustento."
+   ],
+   "source": "Fuente: Código Civil y Comercial (Ley 26.994), arts. 658, 662 y 663"
+  },
+  {
+   "tag": "LEYES 26.378 Y 27.044",
+   "headline": "La CDPD, con jerarquía constitucional",
+   "details": [
+    "La Convención sobre los Derechos de las Personas con Discapacidad, aprobada por la Ley 26.378 (2008), adquirió jerarquía constitucional con la Ley 27.044 (2014). Su art. 28.1 reconoce el derecho a un nivel de vida adecuado, que incluye la alimentación."
+   ],
+   "source": "Fuente: CDPD, art. 28.1; CN, art. 75, incs. 22 y 23"
+  },
+  {
+   "tag": "CÁM. CIV. Y COM. LOMAS DE ZAMORA, SALA I",
+   "headline": "Cuota sin límite temporal",
+   "details": [
+    "En «O. P. K. y otro/a c/ V. C. A. s/ alimentos» (19/3/2021), la Cámara dejó sin efecto el tope de 21 años para el hijo con discapacidad y mantuvo la cuota mientras subsistan las circunstancias, con base en los arts. 1 y 2 del CCyC y en la perspectiva de discapacidad."
+   ],
+   "source": "Fuente: causa N° 8347; TR LALEY AR/JUR/6512/2021"
+  },
+  {
+   "tag": "CCYC, ARTS. 1, 2 Y 3",
+   "headline": "Diálogo de fuentes y solidaridad familiar",
+   "details": [
+    "Los casos se resuelven conforme a la Constitución y a los tratados de derechos humanos, la ley se interpreta de modo coherente con todo el ordenamiento y el juez debe dictar una decisión razonablemente fundada. Con esas pautas y el principio de solidaridad familiar, Cofré sostiene que los casos difíciles tienen respuestas correctas."
+   ],
+   "source": "Fuente: Código Civil y Comercial, arts. 1 a 3"
+  }
+ ],
+ "statement": {
+  "a": "Hoy la solución es jurisprudencial y suele apoyarse en el diálogo de fuentes.",
+  "b": "El Código todavía no contempla de forma expresa al hijo mayor con discapacidad."
+ },
+ "cta": {
+  "l1": "Análisis normativo y jurisprudencial del Observatorio Legislativo Argentino",
+  "l2": "Basado en «Alimentos a favor de hijos e hijas mayores de edad con discapacidad», de Noelia Malvina Cofré"
+ }
+}
