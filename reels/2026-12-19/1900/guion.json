@@ -1,0 +1,64 @@
+{
+ "slug": "2026-12-19_1900_ensayos_cosmeticos_animales",
+ "theme": "light",
+ "filename": "Reel_OLEGISAR_2026-12-19_1900_Ensayos_cosmeticos_en_animales",
+ "articulo": {
+  "url": "https://olegisar.org/penalizacion-de-la-experimentacion-con-cosmeticos-en-animales-no-humanos-cambio-de-paradigma-en-nuestro-ordenamiento-juridico/",
+  "titulo": "Penalización de la experimentación con cosméticos en animales no humanos: cambio de paradigma en nuestro ordenamiento jurídico",
+  "autor": "Aldana Nungeser"
+ },
+ "hook": {
+  "text": "Sin prohibición específica, el ensayo cosmético en animales queda bajo la Ley 14.346 de 1954.",
+  "hl": [
+   1,
+   2,
+   4,
+   5,
+   11,
+   12
+  ],
+  "size": 92
+ },
+ "facts": [
+  {
+   "tag": "LEY 14.346 (B.O. 5/11/1954)",
+   "headline": "Vivisección y experimentación como actos de crueldad",
+   "details": [
+    "El art. 3 considera actos de crueldad la vivisección con fines que no sean científicamente demostrables y en lugares o por personas no autorizados (inc. 1°) y experimentar con animales de grado superior en la escala zoológica al indispensable según la naturaleza de la experiencia (inc. 4°). La pena es de quince días a un año de prisión (art. 1). Ninguna norma nacional veda el ensayo por su finalidad cosmética."
+   ],
+   "source": "Fuente: Ley 14.346, arts. 1 y 3, incs. 1° y 4°"
+  },
+  {
+   "tag": "CÓDIGO CIVIL Y COMERCIAL",
+   "headline": "El animal sigue regido por el estatuto de las cosas",
+   "details": [
+    "El art. 227 define como muebles las cosas que pueden desplazarse por sí mismas o por una fuerza externa, categoría en la que la doctrina ubica a los animales. Los que son objeto de caza o pesca son susceptibles de apropiación (art. 1947) y el daño que causan queda comprendido en el riesgo o vicio de las cosas (arts. 1757 y 1759)."
+   ],
+   "source": "Fuente: CCyC, arts. 227, 1757, 1759 y 1947"
+  },
+  {
+   "tag": "DERECHO COMPARADO",
+   "headline": "Prohibiciones expresas fuera del país",
+   "details": [
+    "La Unión Europea prohíbe el ensayo de productos terminados desde 2004 y el de ingredientes desde 2009, y la comercialización de cosméticos ensayados desde 2009 y 2013. El régimen nació en la Directiva 76/768/CEE y hoy lo recoge el Reglamento 1223/2009. En la región rigen la Ley 2047 de Colombia (desde 2024), la reforma mexicana de la Ley General de Salud (2021) y la Lei 15.183 de Brasil (2025)."
+   ],
+   "source": "Fuente: Dir. 76/768/CEE; Reg. (CE) 1223/2009, art. 18; Ley 2047/2020 (CO); DOF 14/10/2021 (MX); Lei 15.183/2025 (BR)"
+  },
+  {
+   "tag": "CÁMARA DE DIPUTADOS, 2026",
+   "headline": "Proyectos de ley, todavía sin sanción",
+   "details": [
+    "OLEGISAR analizó en 2021 los proyectos S-2069/15 y S-521/17, que no llegaron a sanción. En 2026 ingresaron al menos tres iniciativas (2614-D, 4511-D y 5881-D), que van desde una prohibición condicionada a la existencia de métodos alternativos validados hasta la veda del ensayo, la importación y la comercialización."
+   ],
+   "source": "Fuente: HCDN, exptes. 2614-D-2026, 4511-D-2026 y 5881-D-2026"
+  }
+ ],
+ "statement": {
+  "a": "La ley de 1954 no distingue la finalidad cosmética del ensayo.",
+  "b": "Vedar el ensayo cosmético queda en manos del legislador."
+ },
+ "cta": {
+  "l1": "Análisis normativo y jurisprudencial del Observatorio Legislativo Argentino",
+  "l2": "Basado en «Penalización de la experimentación con cosméticos en animales no humanos»"
+ }
+}
