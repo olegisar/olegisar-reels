@@ -1,0 +1,70 @@
+{
+ "slug": "2026-12-20_1900_compras_publicas_sustentables",
+ "theme": "dark",
+ "filename": "Reel_OLEGISAR_2026-12-20_1900_Compras_publicas_sustentables",
+ "articulo": {
+  "url": "https://olegisar.org/compras-publicas-sustentables-la-transversalidad-de-una-practica-a-medias/",
+  "titulo": "Compras públicas sustentables: la transversalidad de una práctica a medias",
+  "autor": "Magalí Ávalos"
+ },
+ "hook": {
+  "text": "El art. 15 del Decreto 1023/01 no equipara oferta más conveniente con menor precio.",
+  "hl": [
+   4,
+   5,
+   8,
+   9,
+   10,
+   12,
+   13
+  ],
+  "size": 92
+ },
+ "facts": [
+  {
+   "tag": "DECRETO DELEGADO 1023/2001",
+   "headline": "La oferta más conveniente no es la más barata",
+   "details": [
+    "El art. 15 manda adjudicar a la oferta más conveniente según el precio, la calidad, la idoneidad del oferente y las demás condiciones. Para bienes o servicios estandarizados o de uso común, el menor precio se entiende, en principio, como la oferta más conveniente. El art. 3 enumera la eficiencia (inc. a) y la concurrencia (inc. b) entre sus principios."
+   ],
+   "source": "Fuente: Decreto 1023/2001 (B.O. 16/8/2001), arts. 3 y 15",
+   "dur": 8.6
+  },
+  {
+   "tag": "DECRETO 1030/2016, REGLAMENTO",
+   "headline": "La sustentabilidad ya tiene anclaje reglamentario",
+   "details": [
+    "El art. 36 faculta a la Oficina Nacional de Contrataciones a incluir criterios de sustentabilidad en pliegos modelo o a exigir su inclusión en los pliegos particulares. El art. 37 inc. d) los admite en las especificaciones técnicas y el art. 115 faculta al órgano rector a desarrollar mecanismos que promuevan su instrumentación."
+   ],
+   "source": "Fuente: Decreto 1030/2016, arts. 36, 37 inc. d) y 115",
+   "dur": 8.6
+  },
+  {
+   "tag": "ART. 41 CN Y LEY 25.675",
+   "headline": "Un mandato de integrar previsiones ambientales",
+   "details": [
+    "El art. 41 CN impone a las autoridades proveer a la protección del derecho a un ambiente sano. El art. 5 de la Ley 25.675 obliga a todos los niveles de gobierno a integrar previsiones ambientales en sus decisiones, y el art. 3 inc. e) del Decreto 31/2023, vigente, incluye las compras públicas en la gestión sostenible."
+   ],
+   "source": "Fuente: CN, art. 41; Ley 25.675, art. 5; Decreto 31/2023, art. 3 inc. e)",
+   "dur": 8.6
+  },
+  {
+   "tag": "LEY 25.300, ART. 39",
+   "num": "5%",
+   "label": "de preferencia MiPyME para igualar la mejor oferta",
+   "details": [
+    "La preferencia alcanza a las MiPyMEs que ofrezcan bienes o servicios producidos en el país. La norma fija además al menos un 10% de licitaciones y concursos en los que solo compitan MiPyMEs, una medida vertical de reserva de mercado."
+   ],
+   "source": "Fuente: Ley 25.300 (B.O. 7/9/2000), art. 39",
+   "dur": 8.6
+  }
+ ],
+ "statement": {
+  "a": "El régimen vigente ya habilita pliegos con criterios de sustentabilidad.",
+  "b": "Las barreras que identifica el artículo son fácticas, no normativas."
+ },
+ "cta": {
+  "l1": "Análisis normativo del Observatorio Legislativo Argentino",
+  "l2": "Basado en «Compras públicas sustentables», de Magalí Ávalos"
+ }
+}
