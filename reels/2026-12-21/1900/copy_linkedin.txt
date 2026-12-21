@@ -1,0 +1,13 @@
+La insuficiencia del patrimonio fideicomitido, entre lo pactado y el orden público.
+
+El trabajo de Hernán Mercurio publicado por OLEGISAR en 2023 estudia la solución de la Ley 24.441. En el fideicomiso común, el art. 16 excluía la quiebra y confiaba la liquidación al fiduciario. En el financiero, los arts. 23 y 24 la sometían, a falta de previsión contractual, a la asamblea de tenedores de títulos de deuda, con dos tercios para remitir deuda o modificar plazos. El autor considera más acertada esta segunda solución, porque son los beneficiarios quienes deciden.
+
+Ese régimen está derogado desde el 1° de agosto de 2015 (Ley 26.994, art. 3, inc. e, y Ley 27.077). El art. 1687 CCyC conserva la exclusión de la quiebra, pero, a falta de otros recursos previstos en el contrato, pone la liquidación a cargo del juez competente, que fija el procedimiento sobre la base de las normas concursales. La CNCom, Sala D, sostuvo, en un fideicomiso inmobiliario, que la regla es de orden público («Bettini c/ Fideicomiso de Administración Inmobiliaria Club de Viñas Cava Pampa», 4/5/2021). Para el financiero con oferta pública, el art. 1695 exige, salvo pacto o reglamentación en contrario, tres cuartas partes de los títulos emitidos y en circulación. La articulación de esta vía con el art. 1687 es materia de debate doctrinario.
+
+El expte. 0014-PE-2026, sin sanción, propone que la liquidación siga las previsiones contractuales, con intervención judicial subsidiaria, y suprime aquella mayoría. Para OLEGISAR, la decisión legislativa de fondo consiste en definir qué margen conserva la autonomía de la voluntad cuando están en juego los derechos de terceros acreedores.
+
+Artículo completo: https://olegisar.org/fideicomisos-financieros-y-fondos-comunes-de-inversion/ («Fideicomisos financieros y fondos comunes de inversión», de Hernán Mercurio)
+
+Fuentes: InfoLeg (Leyes 24.441, 26.994 y 27.077; CCyC); CNCom, Sala D; HCDN.
+
+#OLEGISAR #DerechoComercial #Fideicomiso #MercadoDeCapitales #DerechoConcursal

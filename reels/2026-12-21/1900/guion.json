@@ -1,0 +1,65 @@
+{
+ "slug": "2026-12-21_1900_insuficiencia_fideicomiso",
+ "theme": "light",
+ "filename": "Reel_OLEGISAR_2026-12-21_1900_Insuficiencia_del_fideicomiso",
+ "articulo": {
+  "url": "https://olegisar.org/fideicomisos-financieros-y-fondos-comunes-de-inversion/",
+  "titulo": "Fideicomisos financieros y fondos comunes de inversión",
+  "autor": "Hernán Mercurio"
+ },
+ "hook": {
+  "text": "El fideicomiso insuficiente no quiebra, y el art. 1687 CCyC prevé su liquidación judicial.",
+  "hl": [
+   1,
+   2,
+   3,
+   4,
+   8,
+   12,
+   13
+  ],
+  "size": 92
+ },
+ "facts": [
+  {
+   "tag": "LEY 24.441, ARTS. 16, 23 Y 24",
+   "headline": "El régimen de la Ley 24.441, derogado desde 2015",
+   "details": [
+    "En el fideicomiso común, el propio fiduciario liquidaba los bienes insuficientes (art. 16). En el financiero, a falta de previsión contractual, resolvía la asamblea de tenedores de títulos de deuda, con dos tercios de los títulos para remitir deuda o modificar plazos (arts. 23 y 24). La Ley 26.994 derogó esos artículos desde el 1° de agosto de 2015."
+   ],
+   "source": "Fuente: Ley 24.441; Ley 26.994, art. 3, inc. e); Ley 27.077, art. 1"
+  },
+  {
+   "tag": "CCyC, ART. 1687",
+   "headline": "La liquidación pasó del fiduciario al juez competente",
+   "details": [
+    "La insuficiencia sigue sin dar lugar a la quiebra. A falta de otros recursos previstos en el contrato, procede la liquidación a cargo del juez, que fija el procedimiento sobre la base de las normas concursales, en lo pertinente. La Sala D de la Cámara Comercial, en un fideicomiso inmobiliario, sostuvo que la regla es de orden público y que ninguna asamblea puede desplazarla."
+   ],
+   "source": "Fuente: CCyC, art. 1687; CNCom, Sala D, 4/5/2021, «Bettini c/ Fideicomiso Club de Viñas Cava Pampa»"
+  },
+  {
+   "tag": "CCyC, ARTS. 1692 Y 1695",
+   "headline": "Tres cuartas partes de los títulos en el fideicomiso financiero",
+   "details": [
+    "El contrato debe prever el supuesto de insuficiencia (art. 1692). En los que tienen oferta pública, y salvo pacto o reglamentación de la CNV en contrario, decide la asamblea con las reglas de la extraordinaria de las sociedades anónimas y el voto favorable de tres cuartas partes de los títulos emitidos y en circulación."
+   ],
+   "source": "Fuente: CCyC, arts. 1692 (texto según Ley 27.440) y 1695"
+  },
+  {
+   "tag": "EXPTE. 0014-PE-2026, EN TRÁMITE",
+   "headline": "Un proyecto de ley propone dar prioridad a lo pactado",
+   "details": [
+    "El Mensaje 322/2026 propone sustituir el art. 1687 para que la insuficiencia se liquide según las previsiones contractuales, con intervención del juez solo si el contrato nada contempla (art. 183). También suprimiría la mayoría de tres cuartas partes (arts. 186 y 187). Ingresó en Diputados en diciembre y no tiene sanción."
+   ],
+   "source": "Fuente: HCDN, expte. 0014-PE-2026, arts. 183, 186 y 187"
+  }
+ ],
+ "statement": {
+  "a": "El patrimonio fideicomitido insuficiente se liquida sin quiebra.",
+  "b": "Al legislador le toca fijar el límite entre lo pactado y el orden público."
+ },
+ "cta": {
+  "l1": "Análisis normativo y jurisprudencial del Observatorio Legislativo Argentino",
+  "l2": "Basado en «Fideicomisos financieros y fondos comunes de inversión»"
+ }
+}
