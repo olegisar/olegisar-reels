@@ -1,0 +1,64 @@
+{
+ "slug": "2026-12-22_1900_cooperativas_y_mutuales",
+ "theme": "dark",
+ "filename": "Reel_OLEGISAR_2026-12-22_1900_Cooperativas_y_mutuales",
+ "articulo": {
+  "url": "https://olegisar.org/las-dificultades-del-asociativismo-en-argentina-y-el-impacto-de-su-regulacion-actual/",
+  "titulo": "Las dificultades del asociativismo en Argentina y el impacto de su regulación actual",
+  "autor": "Luciana Belén Gómez Romero, Martina Prevetti Crosignani y Rosmari Belén Richards (coord. Daniela Rocío Arias)"
+ },
+ "hook": {
+  "text": "Las Leyes 20.337 y 20.321 separan cooperativas y mutuales en voto, excedentes y régimen de socios.",
+  "hl": [
+   2,
+   4,
+   6,
+   8,
+   13,
+   15
+  ],
+  "size": 88
+ },
+ "facts": [
+  {
+   "tag": "LEY 20.337, ART. 2",
+   "headline": "Un voto por asociado, cualquiera sea su capital",
+   "details": [
+    "La cooperativa tiene capital variable y duración ilimitada (inc. 1). Concede un solo voto a cada asociado, cualquiera sea el número de sus cuotas sociales, sin privilegio para iniciadores, fundadores ni consejeros (inc. 3), y limita la responsabilidad de los asociados al monto de las cuotas suscriptas (inc. 11)."
+   ],
+   "source": "Fuente: Ley 20.337, art. 2, incs. 1, 3 y 11 (B.O. 15/5/1973)"
+  },
+  {
+   "tag": "LEY 20.337, ARTS. 42 Y 46",
+   "headline": "El excedente repartible vuelve al asociado como retorno",
+   "details": [
+    "Solo es repartible el excedente que surge de la diferencia entre el costo y el precio del servicio prestado a los asociados. Un 5 % va a reserva legal, un 5 % al fondo de acción asistencial y laboral y un 5 % al fondo de educación y capacitación cooperativas, que debe invertirse cada año. El resto, previo interés a las cuotas si el estatuto lo autoriza, se distribuye como retorno."
+   ],
+   "source": "Fuente: Ley 20.337, arts. 42 y 46"
+  },
+  {
+   "tag": "LEY 20.321, ARTS. 8, 12 Y 15",
+   "headline": "En la mutual, los directivos responden en forma solidaria",
+   "details": [
+    "La mutual distingue socios activos, adherentes y participantes, y solo los activos eligen e integran los órganos (art. 8). Se administra con un órgano directivo de cinco o más miembros y uno de fiscalización de tres o más (art. 12), que responden solidariamente por el manejo de los fondos sociales y personalmente por las multas (art. 15)."
+   ],
+   "source": "Fuente: Ley 20.321 (1973), arts. 8, 12 y 15"
+  },
+  {
+   "tag": "DEC. 420/96 Y RES. INAES 3208/2024",
+   "headline": "Una sola autoridad de aplicación y un padrón en reordenamiento",
+   "details": [
+    "El Decreto 420/96 disolvió el INAC y el INAM y reunió la aplicación de las Leyes 20.321 y 20.337 en un solo instituto, hoy INAES. La Res. 3208/2024 dejó suspendidas en su autorización para funcionar a las entidades que no presentaron documentación asamblearia y estados contables entre febrero de 2017 y septiembre de 2024."
+   ],
+   "source": "Fuente: Decretos 420/96 y 721/2000; Res. INAES 878/2024 y 3208/2024"
+  }
+ ],
+ "statement": {
+  "a": "La ley distingue con precisión las dos figuras de la economía social.",
+  "b": "Sostener la regularidad registral exige una capacidad técnica que muchas entidades no tienen."
+ },
+ "cta": {
+  "l1": "Análisis normativo y jurisprudencial del Observatorio Legislativo Argentino",
+  "l2": "Basado en «Las dificultades del asociativismo», de OLEGISAR"
+ }
+}
