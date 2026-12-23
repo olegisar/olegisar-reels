@@ -1,0 +1,65 @@
+{
+ "slug": "2026-12-23_1900_libertad_condicional_art14",
+ "theme": "light",
+ "filename": "Reel_OLEGISAR_2026-12-23_1900_Libertad_condicional_art_14",
+ "articulo": {
+  "url": "https://olegisar.org/inconstitucionalidad-de-la-norma-del-articulo-14-del-codigo-penal-que-restringe-la-libertad-condicional-segun-la-naturaleza-del-delito-cometido/",
+  "titulo": "Inconstitucionalidad de la norma del artículo 14 del Código Penal que restringe la libertad condicional según la naturaleza del delito cometido",
+  "autor": "Sofía Nani"
+ },
+ "hook": {
+  "text": "El art. 14 del Código Penal veda la libertad condicional según el delito de condena",
+  "hl": [
+   1,
+   2,
+   4,
+   5,
+   8,
+   9,
+   12
+  ],
+  "size": 88
+ },
+ "facts": [
+  {
+   "tag": "LEY 27.375, ART. 38",
+   "headline": "Once incisos que excluyen la libertad condicional",
+   "details": [
+    "El art. 14 del Código Penal mantiene la exclusión de los reincidentes y agrega que tampoco se concederá cuando la condena fuera por homicidios agravados (art. 80), delitos contra la integridad sexual de los arts. 119, 120, 124 a 128 y 130, trata de personas (arts. 145 bis y ter), terrorismo y su financiamiento (arts. 41 quinquies y 306) e infracciones a los arts. 5, 6 y 7 de la Ley 23.737, entre otros."
+   ],
+   "source": "Fuente: Ley 27.375, art. 38 (sanción 5/7/2017, B.O. 28/7/2017)"
+  },
+  {
+   "tag": "CÓDIGO PENAL, ART. 13",
+   "headline": "El régimen general exige tiempo cumplido y valoración individual",
+   "details": [
+    "La regla general habilita la libertad condicional a los 35 años en la perpetua, a los dos tercios en las penas de más de tres años y al año de reclusión u ocho meses de prisión en las de tres años o menos, con informe de la dirección del establecimiento e informe de peritos que pronostique en forma individualizada y favorable la reinserción social."
+   ],
+   "source": "Fuente: Código Penal, art. 13, y art. 14 (texto según Ley 27.375, art. 38)"
+  },
+  {
+   "tag": "CN ART. 75 INC. 22; CADH 5.6; PIDCP 10.3",
+   "headline": "Finalidad resocializadora con jerarquía constitucional",
+   "details": [
+    "La CADH (art. 5.6) asigna a las penas privativas de la libertad la finalidad esencial de reforma y readaptación social de los condenados, y el PIDCP (art. 10.3) asigna esa finalidad al régimen penitenciario. La Ley 27.375 reescribió el art. 1 de la Ley 24.660 con la reinserción como finalidad. La autora ve una contradicción insalvable con una exclusión que rige hasta el vencimiento de la pena."
+   ],
+   "source": "Fuente: CN, arts. 18 y 75 inc. 22; CADH, art. 5.6; PIDCP, art. 10.3; Ley 24.660, art. 1"
+  },
+  {
+   "tag": "CSJN, NÁPOLI, FALLOS 321:3630",
+   "headline": "La igualdad frente a exclusiones por la naturaleza del delito",
+   "details": [
+    "El 22/12/1998 la Corte Suprema declaró que la reforma de la Ley 24.410 al art. 316 del CPPN, que vedaba la excarcelación por la sola naturaleza del delito, era incompatible con la igualdad (art. 16 CN). La autora proyecta ese estándar sobre el art. 14, invoca la culpabilidad, la proporcionalidad y la razonabilidad (arts. 18, 19 y 28 CN) y ve en la exclusión una presunción iuris et de iure."
+   ],
+   "source": "Fuente: CSJN, «Nápoli, Erika Elizabeth y otros», Fallos 321:3630 (22/12/1998)"
+  }
+ ],
+ "statement": {
+  "a": "La exclusión por categoría de delito reemplaza el juicio individual por una presunción legal.",
+  "b": "Para OLEGISAR, esa técnica no supera el examen de igualdad y razonabilidad."
+ },
+ "cta": {
+  "l1": "Análisis normativo y jurisprudencial del Observatorio Legislativo Argentino",
+  "l2": "Basado en el artículo de Sofía Nani publicado por OLEGISAR"
+ }
+}
