@@ -1,0 +1,68 @@
+{
+ "slug": "2026-12-24_1900_habeas_corpus_colectivo",
+ "theme": "dark",
+ "filename": "Reel_OLEGISAR_2026-12-24_1900_Habeas_corpus_colectivo",
+ "articulo": {
+  "url": "https://olegisar.org/derechos-de-incidencia-colectiva-habeas-corpus-y-el-fallo-verbitsky/",
+  "titulo": "Derechos de incidencia colectiva: habeas corpus y el fallo Verbitsky",
+  "autor": "Anabella Izquierdo"
+ },
+ "hook": {
+  "text": "En «Verbitsky» (2005) la Corte admitió el hábeas corpus colectivo por el art. 43 CN",
+  "hl": [
+   1,
+   7,
+   8,
+   9,
+   12,
+   13
+  ],
+  "size": 86
+ },
+ "facts": [
+  {
+   "tag": "CN, ART. 43, ÚLTIMO PÁRRAFO",
+   "headline": "Hábeas corpus ante el agravamiento ilegítimo de las condiciones de detención",
+   "details": [
+    "Lo puede interponer «por el afectado o por cualquiera en su favor», y el juez resuelve de inmediato, aun durante el estado de sitio. La Ley 23.098 (art. 3, inc. 2) ya preveía la vía correctiva desde 1984."
+   ],
+   "source": "Fuente: Constitución Nacional, art. 43; Ley 23.098 (B.O. 25/10/1984)",
+   "dur": 8.4
+  },
+  {
+   "tag": "CSJN, «VERBITSKY», 3/5/2005",
+   "headline": "Legitimación colectiva sin previsión expresa",
+   "details": [
+    "La Corte admitió el hábeas corpus correctivo que el CELS promovió en favor de las personas detenidas en comisarías bonaerenses. Aunque el art. 43 no menciona en forma expresa la vía colectiva, la Corte la reconoció y rechazó la dispersión del reclamo en acciones individuales."
+   ],
+   "source": "Fuente: CSJN, «Verbitsky, Horacio s/ habeas corpus», Fallos: 328:1146, cons. 14 a 19",
+   "dur": 8.4
+  },
+  {
+   "tag": "PARTE DISPOSITIVA DE «VERBITSKY»",
+   "headline": "Las Reglas Mínimas de la ONU como pauta de toda detención",
+   "details": [
+    "La Corte declaró que las Reglas Mínimas para el Tratamiento de los Reclusos, recogidas por la Ley 24.660, son las pautas fundamentales a las que debe adecuarse toda detención, y ordenó que la Suprema Corte bonaerense, por medio de los jueces competentes, hiciera cesar en 60 días la detención de menores y enfermos en comisarías."
+   ],
+   "source": "Fuente: CSJN, Fallos: 328:1146 (3/5/2005); CN, art. 18",
+   "dur": 8.4
+  },
+  {
+   "tag": "CSJN, CSJ 1469/2014/RH1, 13/5/2021",
+   "headline": "Una ejecución que sigue abierta",
+   "details": [
+    "En la misma causa, la Corte hizo lugar a la queja y sostuvo que la tarea encomendada en 2005 debía mantenerse vigente mientras persistieran las condiciones carcelarias que motivaron su intervención."
+   ],
+   "source": "Fuente: CSJN, «Verbitsky, Horacio s/ habeas corpus», 13/5/2021",
+   "dur": 8.4
+  }
+ ],
+ "statement": {
+  "a": "Desde «Verbitsky», el art. 43 admite la tutela colectiva de la libertad física.",
+  "b": "Para la autora, la vía colectiva protege los mismos bienes que la individual, con mayor alcance."
+ },
+ "cta": {
+  "l1": "Análisis normativo y jurisprudencial del Observatorio Legislativo Argentino",
+  "l2": "Basado en el artículo de Anabella Izquierdo publicado por OLEGISAR"
+ }
+}
