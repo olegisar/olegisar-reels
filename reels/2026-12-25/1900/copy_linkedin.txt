@@ -1,0 +1,15 @@
+Vigencia y aplicación en el Reglamento europeo de Inteligencia Artificial
+
+En febrero de 2024, OLEGISAR publicó un análisis de Matías Kehaike sobre el texto entonces provisional de la regulación europea de la IA. Ese texto es hoy el Reglamento (UE) 2024/1689, de 13 de junio de 2024 (DO L de 12/7/2024), en vigor desde el 1 de agosto de 2024.
+
+El dato central de técnica legislativa está en el art. 113, que disocia la entrada en vigor, fijada a los veinte días de la publicación, de la aplicación, que es escalonada. Los capítulos I y II, que incluyen las prácticas prohibidas del art. 5, rigen desde el 2/2/2025; el capítulo V (modelos de IA de uso general) y el capítulo XII (sanciones, salvo el art. 101) desde el 2/8/2025; y el régimen general desde el 2/8/2026.
+
+El Reglamento (UE) 2026/1744, ómnibus digital sobre IA, reformó ese artículo. Los sistemas de alto riesgo del art. 6.2 y el anexo III quedan alcanzados desde el 2/12/2027, y los del art. 6.1 y el anexo I desde el 2/8/2028, mientras que las obligaciones de transparencia del art. 50 no se difirieron, salvo un plazo hasta el 2/12/2026 para el marcado del art. 50.2 en sistemas ya comercializados. El art. 99 mantiene topes de multa de hasta 35 millones de euros o el 7 % del volumen de negocios mundial anual.
+
+La lectura de OLEGISAR es que la fecha de aplicación forma parte del contenido normativo, porque reformar un solo artículo transitorio redefinió qué obligaciones son exigibles y cuándo. El artículo de 2024 ya advertía que el régimen exigiría revisión y adaptación continuas.
+
+Artículo completo: https://olegisar.org/implicaciones-legales-de-la-inteligencia-artificial-un-analisis-de-la-legislacion-europea/
+
+Fuentes: Reglamento (UE) 2024/1689, arts. 5, 6, 50, 99 y 113; Reglamento (UE) 2026/1744, arts. 1, punto 40, y 4.
+
+#OLEGISAR #InteligenciaArtificial #DerechoEuropeo #TécnicaLegislativa #ReglamentoIA
