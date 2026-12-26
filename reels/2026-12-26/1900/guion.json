@@ -1,0 +1,68 @@
+{
+ "slug": "2026-12-26_1900_gestacion_por_sustitucion_transnacional",
+ "theme": "dark",
+ "filename": "Reel_OLEGISAR_2026-12-26_1900_Gestacion_por_sustitucion",
+ "articulo": {
+  "url": "https://olegisar.org/gestacion-por-sustitucion-transnacional/",
+  "titulo": "Gestación por sustitución transnacional",
+  "autor": "Claudia Antonella Capdevilla"
+ },
+ "hook": {
+  "text": "La filiación por gestación por sustitución en el extranjero se examina según el art. 2634 CCCN",
+  "hl": [
+   1,
+   3,
+   5,
+   8,
+   14,
+   15
+  ],
+  "size": 86
+ },
+ "facts": [
+  {
+   "tag": "CCCN, ARTS. 558 Y 562",
+   "headline": "Voluntad procreacional y regla del parto",
+   "details": [
+    "Los nacidos por TRHA son hijos de quien dio a luz y de quien prestó consentimiento previo, informado y libre en los términos de los arts. 560 y 561, con independencia de quién aportó los gametos. El art. 558 limita a dos los vínculos filiales. El Proyecto de 2012 regulaba la gestación por sustitución en el art. 562, pero el texto sancionado la suprimió."
+   ],
+   "source": "Fuente: CCCN (Ley 26.994), arts. 558 y 560 a 562",
+   "dur": 8.6
+  },
+  {
+   "tag": "CCCN, ART. 2634",
+   "headline": "Reconocimiento del emplazamiento filial constituido en el extranjero",
+   "details": [
+    "Todo emplazamiento filial constituido según el derecho extranjero debe reconocerse conforme a los principios de orden público argentino, en especial el interés superior del niño. El segundo párrafo integra al orden público los principios de la filiación por TRHA y manda adoptar la decisión que beneficie al niño."
+   ],
+   "source": "Fuente: CCCN, arts. 2600 y 2634",
+   "dur": 8.4
+  },
+  {
+   "tag": "TEDH, MENNESSON Y LABASSEE C. FRANCIA",
+   "headline": "La identidad filial integra la vida privada del niño",
+   "details": [
+    "El 26/6/2014 el TEDH declaró, por unanimidad, que la negativa francesa a reconocer la filiación establecida en los Estados Unidos violó el art. 8 del CEDH en cuanto a la vida privada de los niños, no en cuanto a la vida familiar. En su primera opinión consultiva (10/4/2019) admitió la adopción como vía de reconocimiento de la madre de intención."
+   ],
+   "source": "Fuente: TEDH, n.º 65192/11 y 65941/11; opinión consultiva P16-2018-001",
+   "dur": 8.6
+  },
+  {
+   "tag": "CSJN, 22/10/2024",
+   "headline": "Los arts. 558 y 562 rigen también la gestación por sustitución",
+   "details": [
+    "En «S., I. N. c/ A., C. L. s/ impugnación de filiación», sobre una gestación realizada en el país, la Corte confirmó el rechazo de la demanda que pretendía desplazar a la gestante. Sostuvo que, aunque la técnica no tiene reglamentación diferenciada, esas normas regulan la filiación y son de orden público, indisponibles por convenio (art. 12 CCCN)."
+   ],
+   "source": "Fuente: CSJN, CIV 86767/2015, 22/10/2024",
+   "dur": 8.6
+  }
+ ],
+ "statement": {
+  "a": "La gestación por sustitución sigue sin regulación diferenciada.",
+  "b": "Para la autora, la ley debe equilibrar comitentes, gestante y niño."
+ },
+ "cta": {
+  "l1": "Análisis normativo y jurisprudencial del Observatorio Legislativo Argentino",
+  "l2": "Basado en el artículo de Claudia Antonella Capdevilla publicado por OLEGISAR"
+ }
+}
