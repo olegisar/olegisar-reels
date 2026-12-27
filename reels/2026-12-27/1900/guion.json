@@ -1,0 +1,66 @@
+{
+ "slug": "2026-12-27_1900_costumbre_instantanea",
+ "theme": "light",
+ "filename": "Reel_OLEGISAR_2026-12-27_1900_Costumbre_instantanea",
+ "articulo": {
+  "url": "https://olegisar.org/el-factor-temporal-de-la-costumbre-internacional/",
+  "titulo": "El factor temporal de la costumbre internacional",
+  "autor": "Jazmín Eroles"
+ },
+ "hook": {
+  "text": "La costumbre internacional exige práctica general y opinio iuris, aunque no una duración determinada",
+  "hl": [
+   1,
+   2,
+   4,
+   5,
+   7,
+   8,
+   12,
+   13
+  ],
+  "size": 86
+ },
+ "facts": [
+  {
+   "tag": "ESTATUTO DE LA CIJ, ART. 38.1.B",
+   "headline": "Elemento material y elemento psicológico",
+   "details": [
+    "El art. 38.1.b manda aplicar «la costumbre internacional como prueba de una práctica generalmente aceptada como derecho». La doctrina clásica distingue dos elementos, la práctica reiterada de los Estados y la opinio iuris, que es la convicción de su obligatoriedad. En el caso «Derecho de asilo» (Colombia c. Perú, 20/11/1950) la CIJ exigió un uso constante y uniforme."
+   ],
+   "source": "Fuente: Estatuto de la CIJ, art. 38; CIJ, Recueil 1950, pp. 276 y 277"
+  },
+  {
+   "tag": "BIN CHENG, 1965",
+   "headline": "La tesis de la costumbre instantánea",
+   "details": [
+    "Bin Cheng sostuvo que la opinio iuris expresada en resoluciones adoptadas por unanimidad en la Asamblea General, como la 1721 (XVI) de 1961 y la 1962 (XVIII) de 1963 sobre el espacio ultraterrestre, podía generar costumbre sin una práctica prolongada, de modo que la práctica pasaba a ser solo prueba de la norma."
+   ],
+   "source": "Fuente: B. Cheng, Indian Journal of International Law, vol. 5 (1965), pp. 23 a 48"
+  },
+  {
+   "tag": "CIJ, MAR DEL NORTE, 20/2/1969",
+   "headline": "Un período breve no basta para descartar la costumbre",
+   "details": [
+    "En el párr. 74 la Corte admitió que el transcurso de un período breve no es, por sí solo, un obstáculo para que una regla convencional se vuelva consuetudinaria. Exigió, en cambio, que en ese lapso la práctica estatal, incluida la de los Estados especialmente afectados, fuera extensa y prácticamente uniforme y mostrara el reconocimiento de una obligación jurídica."
+   ],
+   "source": "Fuente: CIJ, Recueil 1969, p. 43, párr. 74"
+  },
+  {
+   "tag": "CDI, CONCLUSIONES DE 2018",
+   "headline": "Duración flexible, práctica indispensable",
+   "details": [
+    "La conclusión 8.2 dispone que, si la práctica es general, no se requiere una duración determinada. Según las conclusiones 12.1 y 12.2, una resolución de una organización internacional no puede, por sí sola, crear una norma consuetudinaria, aunque puede servir de prueba de su existencia o contribuir a su desarrollo. La Asamblea General tomó nota de las conclusiones en la res. 73/203, de 20/12/2018."
+   ],
+   "source": "Fuente: CDI, informe A/73/10; AG, res. 73/203"
+  }
+ ],
+ "statement": {
+  "a": "La práctica admite plazos breves, pero debe ser general.",
+  "b": "Para la autora, sin práctica constante no hay costumbre internacional."
+ },
+ "cta": {
+  "l1": "Análisis normativo y jurisprudencial del Observatorio Legislativo Argentino",
+  "l2": "Basado en el artículo de Jazmín Eroles publicado por OLEGISAR"
+ }
+}
