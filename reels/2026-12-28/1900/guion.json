@@ -1,0 +1,64 @@
+{
+ "slug": "2026-12-28_1900_infanticidio",
+ "theme": "dark",
+ "filename": "Reel_OLEGISAR_2026-12-28_1900_Infanticidio",
+ "articulo": {
+  "url": "https://olegisar.org/de-la-derogacion-a-la-incorporacion-la-figura-del-infanticidio/",
+  "titulo": "De la derogación a la incorporación: la figura del infanticidio",
+  "autor": "Antonela Tomatis"
+ },
+ "hook": {
+  "text": "Infanticidio: desde la Ley 24.410, la conducta se subsume en el homicidio agravado por el vínculo",
+  "hl": [
+   0,
+   3,
+   4,
+   11,
+   12,
+   15
+  ],
+  "size": 86
+ },
+ "facts": [
+  {
+   "tag": "LEY 24.410, ART. 1",
+   "headline": "Derogación del art. 81 inc. 2 del Código Penal",
+   "details": [
+    "La Ley 24.410 (sancionada el 30/11/1994, B.O. 2/1/1995) derogó el tipo privilegiado de infanticidio. El texto suprimido reprimía con reclusión de hasta tres años o prisión de seis meses a dos años a la madre que, para ocultar su deshonra, matare a su hijo durante el nacimiento o mientras se encontrara bajo la influencia del estado puerperal, y extendía la atenuación a ciertos parientes."
+   ],
+   "source": "Fuente: Ley 24.410, art. 1; CP, art. 81 inc. 2 (texto derogado)"
+  },
+  {
+   "tag": "CP, ARTS. 80 INC. 1 Y 82",
+   "headline": "Perpetua como regla y dos atenuaciones",
+   "details": [
+    "Sin tipo autónomo rige el art. 80 inc. 1, con reclusión o prisión perpetua. Si median circunstancias extraordinarias de atenuación, el juez puede aplicar de 8 a 25 años (art. 80, último párrafo, según Ley 26.791). Si concurre emoción violenta excusable, el art. 82 fija de 10 a 25 años, de modo que la atenuante facultativa admite un mínimo inferior, incoherencia que señalaba Núñez."
+   ],
+   "source": "Fuente: CP, arts. 80 y 82; Ley 26.791, B.O. 14/12/2012"
+  },
+  {
+   "tag": "HCDN, SESIÓN DEL 8/9/2010",
+   "headline": "Media sanción sin el móvil del honor",
+   "details": [
+    "Diputados aprobó en forma conjunta los expedientes 67-D-2010, 51-CD-2010, 1328-D-2010 y 3537-D-2010 con 170 votos afirmativos. El texto reincorporaba el inc. 2 del art. 81, con prisión de seis meses a tres años para la madre que matare a su hijo bajo la influencia del estado puerperal, y suprimía la referencia a la deshonra. En el Senado perdió estado parlamentario."
+   ],
+   "source": "Fuente: HCDN, OD 871/2010 y trámite del expte. 3537-D-2010"
+  },
+  {
+   "tag": "DOCTRINA",
+   "headline": "Del honor a la culpabilidad disminuida",
+   "details": [
+    "Creus y Buompadre entienden que el supuesto queda cubierto por las circunstancias extraordinarias de atenuación del art. 80 o, en su caso, por la emoción violenta. Núñez veía en el infanticidio un tipo independiente, y Zaffaroni y Castex fundan su autonomía en una imputabilidad disminuida por el estado puerperal, que no llega a la inimputabilidad del art. 34 inc. 1."
+   ],
+   "source": "Fuente: A. Tomatis, OLEGISAR (29/7/2021)"
+  }
+ ],
+ "statement": {
+  "a": "Sin tipo autónomo, la escala depende de atenuantes genéricas.",
+  "b": "Para la autora, la culpabilidad disminuida justifica reincorporar la figura."
+ },
+ "cta": {
+  "l1": "Análisis normativo y doctrinario del Observatorio Legislativo Argentino",
+  "l2": "Basado en el artículo de Antonela Tomatis publicado por OLEGISAR"
+ }
+}
