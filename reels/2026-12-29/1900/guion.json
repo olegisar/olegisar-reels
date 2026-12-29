@@ -1,0 +1,63 @@
+{
+ "slug": "2026-12-29_1900_cirugia_estetica_resultado",
+ "theme": "light",
+ "filename": "Reel_OLEGISAR_2026-12-29_1900_Cirugia_estetica_resultado",
+ "articulo": {
+  "url": "https://olegisar.org/la-responsabilidad-legal-de-los-cirujanos-plasticos/",
+  "titulo": "La responsabilidad legal de los cirujanos plásticos",
+  "autor": "Matías Ahmed Kehaike Caló"
+ },
+ "hook": {
+  "text": "Cirugía estética: el CCCN hace objetiva la responsabilidad si el profesional comprometió un resultado concreto",
+  "hl": [
+   0,
+   1,
+   5,
+   13,
+   14
+  ],
+  "size": 84
+ },
+ "facts": [
+  {
+   "tag": "CCCN, ART. 774",
+   "headline": "Tres modalidades de la prestación de servicios",
+   "details": [
+    "El inc. a regula la obligación de realizar cierta actividad con la diligencia apropiada, independientemente de su éxito, e incluye las cláusulas de buenos oficios o mejores esfuerzos. El inc. b contempla procurar un resultado concreto con independencia de su eficacia, y el inc. c, procurar el resultado eficaz prometido, como en la cláusula llave en mano."
+   ],
+   "source": "Fuente: CCCN, art. 774 (Ley 26.994, vigente desde el 1/8/2015)"
+  },
+  {
+   "tag": "CCCN, ARTS. 1768 Y 1723",
+   "headline": "Subjetiva como regla, objetiva si hay resultado",
+   "details": [
+    "El art. 1768 somete al profesional liberal a las reglas de las obligaciones de hacer y fija una responsabilidad subjetiva, excepto que se haya comprometido un resultado concreto. El art. 1723 dispone que, cuando de la obligación o de lo convenido surge que el deudor debe obtener un resultado determinado, la responsabilidad es objetiva y la culpa deja de ser relevante (art. 1722)."
+   ],
+   "source": "Fuente: CCCN, arts. 1722, 1723 y 1768"
+  },
+  {
+   "tag": "LEY 17.132, ART. 20",
+   "headline": "Prohibición de prometer la curación",
+   "details": [
+    "En su ámbito de aplicación, la ley de ejercicio de la medicina prohíbe anunciar o prometer la curación fijando plazos (inc. 1) y la conservación de la salud (inc. 2). En la cirugía estética, en cambio, el paciente busca una mejora determinada, y el autor advierte que, sin la promesa de un resultado eficaz, el paciente no aceptaría someterse al acto quirúrgico."
+   ],
+   "source": "Fuente: Ley 17.132, art. 20 incs. 1 y 2 (B.O. 31/1/1967)"
+  },
+  {
+   "tag": "DOCTRINA",
+   "headline": "Medios o resultado: el debate doctrinario",
+   "details": [
+    "Royo Villanova sostiene que el cirujano podrá garantizar que su obrar no producirá un perjuicio mayor al que se pretende corregir. Bueres, en cambio, entiende que desde el inicio el resultado afianzado apunta a un mejoramiento estético. Para el autor, el factor de atribución es objetivo porque el profesional se compromete a un resultado, y tratarlo como obligación de medios contradice la legislación vigente."
+   ],
+   "source": "Fuente: M. A. Kehaike Caló, OLEGISAR (9/10/2023)"
+  }
+ ],
+ "statement": {
+  "a": "La calificación depende de lo que el cirujano se comprometió a lograr.",
+  "b": "Si prometió un resultado concreto, rige el factor objetivo del art. 1723."
+ },
+ "cta": {
+  "l1": "Análisis normativo y doctrinario del Observatorio Legislativo Argentino",
+  "l2": "Basado en el artículo de Matías Ahmed Kehaike Caló publicado por OLEGISAR"
+ }
+}
