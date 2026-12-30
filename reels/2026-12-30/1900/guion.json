@@ -1,0 +1,67 @@
+{
+ "slug": "2026-12-30_1900_moneda_extranjera_765",
+ "theme": "dark",
+ "filename": "Reel_OLEGISAR_2026-12-30_1900_Moneda_extranjera_765",
+ "articulo": {
+  "url": "https://olegisar.org/las-implicancias-juridicas-y-economicas-de-la-coexistencia-de-multiples-tipos-de-cambio/",
+  "titulo": "Las implicancias jurídicas y económicas de la coexistencia de múltiples tipos de cambio",
+  "autor": "Valentín Alfredo Bonato"
+ },
+ "hook": {
+  "text": "Art. 765 CCCN: del equivalente en pesos al pago exclusivo en la moneda pactada",
+  "hl": [
+   1,
+   4,
+   6,
+   12,
+   13
+  ],
+  "size": 92
+ },
+ "facts": [
+  {
+   "tag": "CCCN, ART. 765 (LEY 26.994)",
+   "headline": "Moneda extranjera como cantidades de cosas",
+   "details": [
+    "En su texto original, si se estipulaba dar moneda sin curso legal en la República, la obligación se consideraba de dar cantidades de cosas y el deudor podía liberarse dando el equivalente en moneda de curso legal. La doctrina mayoritaria la entendió como norma supletoria, renunciable por las partes."
+   ],
+   "source": "Fuente: Ley 26.994, art. 765 (texto original, B.O. 8/10/2014)",
+   "dur": 8.6
+  },
+  {
+   "tag": "JURISPRUDENCIA NACIONAL, 2020",
+   "headline": "La cotización del equivalente",
+   "details": [
+    "La norma no fijaba el tipo de cambio del equivalente. La Sala A de la Cámara Nacional en lo Comercial, en «Bormar S.A. c/ Suárez» (17/11/2020), aplicó la cotización oficial accesible al particular, mientras que la Cámara Nacional en lo Civil admitió el dólar MEP."
+   ],
+   "source": "Fuente: CNCom, Sala A, expte. 4503/2019; V. A. Bonato, OLEGISAR (22/3/2021)",
+   "dur": 8.6
+  },
+  {
+   "tag": "DNU 70/2023, ARTS. 250 Y 251",
+   "headline": "Solo libera la moneda pactada",
+   "details": [
+    "El decreto sustituyó los arts. 765 y 766. El deudor solo se libera si entrega las cantidades comprometidas en la moneda pactada, sea o no de curso legal, y los jueces no pueden modificar la forma de pago ni la moneda acordada, de modo que desaparece la facultad de pagar el equivalente."
+   ],
+   "source": "Fuente: Decreto 70/2023 (B.O. 21/12/2023), arts. 250 y 251",
+   "dur": 8.6
+  },
+  {
+   "tag": "LEY 26.122, ART. 24",
+   "headline": "Vigente mientras no lo rechacen ambas Cámaras",
+   "details": [
+    "El Senado rechazó el decreto el 14/3/2024, por 42 votos contra 25. La Cámara de Diputados no se pronunció, y su sesión especial del 15/10/2026 no alcanzó quórum. Como la derogación exige el rechazo de ambas Cámaras, los arts. 765 y 766 conservan el texto dado por el decreto."
+   ],
+   "source": "Fuente: Senado de la Nación (14/3/2024); Ley 26.122, art. 24; HCDN",
+   "dur": 8.6
+  }
+ ],
+ "statement": {
+  "a": "La renuncia al art. 765 dejó de ser necesaria en los contratos nuevos.",
+  "b": "Resta definir, por el art. 7 CCCN, qué texto rige los contratos previos."
+ },
+ "cta": {
+  "l1": "Análisis normativo y jurisprudencial del Observatorio Legislativo Argentino",
+  "l2": "Basado en el artículo de Valentín A. Bonato publicado por OLEGISAR"
+ }
+}
