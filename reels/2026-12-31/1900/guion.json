@@ -1,0 +1,68 @@
+{
+ "slug": "2026-12-31_1900_prision_preventiva",
+ "theme": "light",
+ "filename": "Reel_OLEGISAR_2026-12-31_1900_Prision_preventiva",
+ "articulo": {
+  "url": "https://olegisar.org/aspectos-elementales-de-la-prision-preventiva/",
+  "titulo": "Aspectos elementales de la prisión preventiva",
+  "autor": "Casandra Bonilla"
+ },
+ "hook": {
+  "text": "La prisión preventiva es cautelar: solo la fundan el peligro de fuga o la obstaculización",
+  "hl": [
+   1,
+   2,
+   4,
+   11,
+   14
+  ],
+  "size": 92
+ },
+ "facts": [
+  {
+   "tag": "PIDCP, ART. 9.3 Y CADH, ART. 7.5",
+   "headline": "La libertad durante el proceso es la regla",
+   "details": [
+    "Con jerarquía constitucional por el art. 75 inc. 22 CN, el Pacto dispone que la prisión preventiva «no debe ser la regla general» y permite subordinar la libertad a garantías de comparecencia. Leído con el art. 18 CN, el encierro procesal solo se justifica como cautela del proceso."
+   ],
+   "source": "Fuente: PIDCP, art. 9.3; CADH, art. 7.5; CN, arts. 18 y 75 inc. 22",
+   "dur": 8.6
+  },
+  {
+   "tag": "CPPF, ART. 17 (LEY 27.785)",
+   "headline": "Fuga u obstaculización, y la reiterancia como pauta",
+   "details": [
+    "Desde marzo de 2025, las medidas restrictivas de la libertad «solo podrán fundarse» en peligro real de fuga o de obstaculización de la investigación. Para evaluar esos peligros, el juez debe tener especialmente en cuenta la reiterancia delictiva, es decir, la imputación coexistente en otros procesos."
+   ],
+   "source": "Fuente: Ley 27.785 (B.O. 7/3/2025), arts. 3 y 7 (art. 17 CPPF y art. 280 CPPN)",
+   "dur": 8.6
+  },
+  {
+   "tag": "CPPF, ARTS. 210, 221 Y 222",
+   "headline": "La preventiva, último de los once incisos",
+   "details": [
+    "El art. 210 gradúa las medidas de coerción, desde la promesa de someterse al proceso hasta el arresto domiciliario, y reserva la prisión preventiva (inc. k) para cuando las anteriores no basten. Desde la Res. 2/2019, los arts. 210, 221 y 222 rigen en todos los tribunales con competencia penal federal."
+   ],
+   "source": "Fuente: CPPF, art. 210 (Ley 27.785, art. 4), arts. 221 y 222; Res. 2/2019 COMCPPF",
+   "dur": 8.6
+  },
+  {
+   "tag": "LEY 24.390, ART. 1 (LEY 25.430)",
+   "num": "2 + 1",
+   "label": "años como máximo sin sentencia",
+   "details": [
+    "Como regla, la prisión preventiva no puede superar dos años sin sentencia (con las exclusiones del art. 11). Por la cantidad de delitos o la evidente complejidad de la causa, puede prorrogarse un año más por resolución fundada, comunicada de inmediato al tribunal superior."
+   ],
+   "source": "Fuente: Ley 24.390, arts. 1 y 11, texto según Ley 25.430 (B.O. 1/6/2001)",
+   "dur": 8.6
+  }
+ ],
+ "statement": {
+  "a": "La cautela no puede equivaler a la pena, ni en calidad ni en tiempo.",
+  "b": "La Ley 27.785 sumó la reiterancia a esa evaluación (arts. 17 y 222 bis CPPF)."
+ },
+ "cta": {
+  "l1": "Análisis normativo y jurisprudencial del Observatorio Legislativo Argentino",
+  "l2": "Basado en el artículo de Casandra Bonilla publicado por OLEGISAR"
+ }
+}
