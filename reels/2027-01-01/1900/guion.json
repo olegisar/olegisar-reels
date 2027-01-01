@@ -1,0 +1,69 @@
+{
+ "slug": "2027-01-01_1900_fake_news_censura_previa",
+ "theme": "dark",
+ "filename": "Reel_OLEGISAR_2027-01-01_1900_Fake_news",
+ "articulo": {
+  "url": "https://olegisar.org/el-dilema-de-legislar-las-fake-news/",
+  "titulo": "El dilema de legislar las “fake news”",
+  "autor": "Antonela Tomatis"
+ },
+ "hook": {
+  "text": "Contra la desinformación, la CADH solo admite responsabilidades ulteriores fijadas por ley, no censura previa",
+  "hl": [
+   2,
+   4,
+   7,
+   8,
+   13,
+   14
+  ],
+  "size": 86
+ },
+ "facts": [
+  {
+   "tag": "CN, ART. 14 Y CADH, ART. 13.2",
+   "headline": "Sin censura previa, solo responsabilidades ulteriores",
+   "details": [
+    "El art. 14 CN garantiza publicar las ideas por la prensa «sin censura previa». El art. 13.2 CADH, con jerarquía constitucional, solo admite responsabilidades ulteriores «expresamente fijadas por la ley» y necesarias para asegurar el respeto a los derechos o a la reputación de los demás, la seguridad nacional, el orden público o la salud o la moral públicas."
+   ],
+   "source": "Fuente: CN, arts. 14 y 75 inc. 22; CADH, art. 13.2; Ley 26.032, art. 1",
+   "dur": 8.6
+  },
+  {
+   "tag": "CÓDIGO PENAL, ART. 211",
+   "num": "2 a 6",
+   "label": "años de prisión por intimidación pública",
+   "details": [
+    "A falta de un tipo específico, durante la pandemia se imputó como intimidación pública la difusión de noticias falsas sobre contagios masivos. La figura exige la finalidad de infundir temor público o suscitar tumultos o desórdenes, y la doctrina la considera de peligro abstracto, porque no requiere que el temor o el desorden efectivamente se produzcan."
+   ],
+   "source": "Fuente: Código Penal, art. 211; A. Tomatis, OLEGISAR (23/4/2021)",
+   "dur": 8.6
+  },
+  {
+   "tag": "PROYECTO S-848/2020 Y LEY 13.640",
+   "headline": "La regulación proyectada caducó sin sanción",
+   "details": [
+    "El proyecto proponía obligar a las redes sociales de más de un millón de usuarios a recibir quejas y a eliminar o bloquear contenidos ilegales, con un Cuerpo de Expertos a cargo de la evaluación. Sin sanción en el año de su ingreso ni en el siguiente, caducó por el art. 1 de la Ley 13.640, y la Argentina sigue sin una ley específica."
+   ],
+   "source": "Fuente: Senado, expte. 848-S-2020 (6/5/2020); Ley 13.640, art. 1 (texto según Ley 23.821)",
+   "dur": 8.6
+  },
+  {
+   "tag": "CSJN, «RODRÍGUEZ, MARÍA BELÉN» (2014)",
+   "headline": "El buscador responde por culpa",
+   "details": [
+    "La Corte Suprema descartó la responsabilidad objetiva de los buscadores, que no tienen un deber general de monitorear contenidos ajenos, y la admitió desde el efectivo conocimiento de la ilicitud no seguido de un actuar diligente. Ese conocimiento exige notificación fehaciente si la ilicitud es palmaria, y judicial o administrativa si requiere esclarecimiento."
+   ],
+   "source": "Fuente: CSJN, «Rodríguez, María Belén c/ Google Inc.», Fallos: 337:1174 (28/10/2014)",
+   "dur": 8.6
+  }
+ ],
+ "statement": {
+  "a": "La regla es la sanción posterior, y la censura previa se presume inconstitucional.",
+  "b": "Las prohibiciones genéricas de «noticias falsas» no superan ese test."
+ },
+ "cta": {
+  "l1": "Análisis normativo y jurisprudencial del Observatorio Legislativo Argentino",
+  "l2": "Basado en el artículo de Antonela Tomatis publicado por OLEGISAR"
+ }
+}

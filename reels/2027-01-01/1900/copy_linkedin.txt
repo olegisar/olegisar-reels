@@ -1,0 +1,13 @@
+Toda regulación de las noticias falsas parte de la interdicción de la censura previa. El art. 14 de la Constitución Nacional garantiza publicar las ideas por la prensa sin censura previa, y el art. 13.2 de la Convención Americana sobre Derechos Humanos, con jerarquía constitucional por el art. 75 inc. 22, solo admite responsabilidades ulteriores, expresamente fijadas por la ley y necesarias para asegurar el respeto de los derechos o la reputación de los demás, la seguridad nacional, el orden público o la salud o la moral públicas. La Ley 26.032 incluyó en esa garantía la información difundida por internet.
+
+La Argentina carece de un tipo penal específico. Durante la pandemia, la difusión de alarmas falsas se imputó como intimidación pública (art. 211 CP, prisión de dos a seis años), figura de peligro abstracto que exige dolo directo, orientado a infundir temor público o suscitar tumultos o desórdenes. El proyecto S-848/2020, que proponía obligar a las plataformas de más de un millón de usuarios a remover contenidos ilegales bajo la evaluación de un Cuerpo de Expertos, caducó por aplicación del art. 1 de la Ley 13.640.
+
+La jurisprudencia de la Corte Suprema ofrece el criterio más preciso sobre intermediarios. En «Rodríguez, María Belén c/ Google Inc.» (Fallos: 337:1174, 28/10/2014) descartó la responsabilidad objetiva de los buscadores y la limitó a la culpa posterior al efectivo conocimiento de la ilicitud, con una notificación diferenciada según que la ilicitud sea palmaria o requiera esclarecimiento.
+
+Para OLEGISAR, cualquier regulación futura tendrá que construirse sobre responsabilidades ulteriores y tipos precisos, en línea con la Declaración Conjunta de los relatores especiales (3/3/2017), que en su punto 2.a considera incompatibles las prohibiciones genéricas de «noticias falsas».
+
+Basado en "El dilema de legislar las «fake news»", de Antonela Tomatis, publicado en olegisar.org. Artículo completo: https://olegisar.org/el-dilema-de-legislar-las-fake-news/
+
+Fuentes: CN, arts. 14 y 75 inc. 22; CADH, art. 13.2; Ley 26.032; Código Penal, art. 211; Senado, expte. 848-S-2020; Ley 13.640; CSJN, Fallos: 337:1174; Declaración Conjunta (Viena, 3/3/2017).
+
+#OLEGISAR #LibertadDeExpresion #DerechoConstitucional #Desinformacion #CSJN
