@@ -1,0 +1,68 @@
+{
+ "slug": "2027-01-02_1900_gratuidad_universitaria_extranjeros",
+ "theme": "dark",
+ "filename": "Reel_OLEGISAR_2027-01-02_1900_Gratuidad_universitaria",
+ "articulo": {
+  "url": "https://olegisar.org/arancel-para-extranjeros-en-la-universidad-publica-analisis-del-proyecto-de-modificacion-de-la-ley-de-educacion-superior/",
+  "titulo": "Arancel para extranjeros en la universidad pública: análisis del proyecto de modificación de la Ley de Educación Superior",
+  "autor": "Martín J. Quinterno"
+ },
+ "hook": {
+  "text": "El DNU 366/2025 garantiza la gratuidad de grado a argentinos nativos u optantes y residentes permanentes",
+  "hl": [
+   1,
+   2,
+   5,
+   7,
+   14,
+   15
+  ],
+  "size": 86
+ },
+ "facts": [
+  {
+   "tag": "LEY 24.521, ART. 2 BIS (LEY 27.204)",
+   "headline": "Desde 2015, gratuidad sin distinción de nacionalidad",
+   "details": [
+    "La Ley 27.204 incorporó el art. 2 bis a la Ley de Educación Superior. Los estudios de grado en las instituciones de gestión estatal «son gratuitos» y se prohíbe establecer sobre ellos cualquier gravamen, tasa, impuesto, arancel o tarifa, directos o indirectos, sin distinguir entre argentinos y extranjeros."
+   ],
+   "source": "Fuente: Ley 27.204, art. 3 (B.O. 11/11/2015)",
+   "dur": 8.6
+  },
+  {
+   "tag": "PROYECTO DE LEY BASES, ART. 553",
+   "headline": "El arancel proyectado no llegó a la Ley 27.742",
+   "details": [
+    "El proyecto 0025-PE-2023 reservaba la gratuidad a los argentinos nativos o por opción y a los residentes permanentes, y facultaba a las universidades a arancelar al resto. OLEGISAR objetó que la fórmula no menciona a los naturalizados (art. 2, Ley 346). La Ley 27.742 se sancionó sin esa reforma."
+   ],
+   "source": "Fuente: HCDN, expte. 0025-PE-2023, art. 553; M. J. Quinterno, OLEGISAR (13/5/2024)",
+   "dur": 8.6
+  },
+  {
+   "tag": "DNU 366/2025, ART. 35",
+   "headline": "Retribuciones facultativas por vía del art. 59 inc. c)",
+   "details": [
+    "El art. 35 sustituyó el art. 2 bis con la misma fórmula de «nativos o por opción» y residentes permanentes. Para quienes no estén incluidos, las instituciones «podrán establecer retribuciones» conforme al art. 59 inc. c), que integra su autarquía económico-financiera. Es una facultad, no un deber, y se admiten becas por estatuto o convenio."
+   ],
+   "source": "Fuente: DNU 366/2025, art. 35 (B.O. 29/5/2025); Ley 24.521, art. 59",
+   "dur": 8.6
+  },
+  {
+   "tag": "LEY 25.871, ART. 7 (DNU 366/2025, ART. 2)",
+   "headline": "Terciario y universitario ya no figuran en el art. 7",
+   "details": [
+    "El texto original impedía que la irregularidad migratoria obstara a la admisión como alumno en el nivel «primario, secundario, terciario o universitario». El nuevo art. 7 limita ese derecho a los niveles inicial, primario y secundario. Según la Ley 26.122, el DNU rige mientras ambas Cámaras no lo rechacen expresamente."
+   ],
+   "source": "Fuente: Ley 25.871, art. 7 (texto original y DNU 366/2025, art. 2); Ley 26.122, arts. 17, 22 y 24",
+   "dur": 8.6
+  }
+ ],
+ "statement": {
+  "a": "El art. 75 inc. 19 CN manda garantizar por ley la gratuidad educativa estatal.",
+  "b": "Hoy depende del origen de la ciudadanía o de la residencia permanente."
+ },
+ "cta": {
+  "l1": "Análisis normativo y jurisprudencial del Observatorio Legislativo Argentino",
+  "l2": "Basado en «Arancel para extranjeros en la universidad pública», publicado por OLEGISAR"
+ }
+}
